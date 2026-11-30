@@ -4,6 +4,13 @@ Window: last **30 days** · 30 papers across 9 fields · drawn from 2 sources.
 
 ## Agricultural & Environmental Economics
 
+### [Nonwage Benefits at Small Firms: Evidence from Payroll Records](https://www.nber.org/papers/w36079#fromrss)
+*Adam Bloomfield, Nich Tremper, Sita Slavov* — **NBER WP**, 2026-11-30 — _Agricultural & Environmental Economics_
+
+This paper provides new evidence on nonwage benefit provision at small firms using administrative payroll-platform data for 598,549 firms from 2018 through the third quarter of 2025. We construct quarterly firm-level indicators for health-related benefits, retirement benefits, and paid leave. Benefit provision is common but far from universal: 40 percent of firms are observed with at least one main benefit category, and prevalence rises sharply with firm size and payroll scale and varies substantially across industries. Among firms whose first benefit is observed after their first observed pay...
+
+---
+
 ### [Designing Low Emission Zones: Theory and Evidence](https://www.nber.org/papers/w36037#fromrss)
 *Nano Barahona, Natalia Fabra, Imelda, Juan-Pablo Montero* — **NBER WP**, 2026-11-30 — _Agricultural & Environmental Economics_
 
@@ -46,13 +53,6 @@ Can tax subsidies expand the geographic reach of startup investing? Despite deca
 
 ---
 
-### [The Effects of Private Plan Subsidies on Enrollment: Evidence from Medicare Advantage](https://www.nber.org/papers/w36042#fromrss)
-*Paul D. Jacobs, Timothy J. Layton* — **NBER WP**, 2026-11-30 — _Business Economics & Innovation, Health, Education & Welfare_
-
-Some social insurance programs, including the Medicare program in the United States, allow beneficiaries to choose between public and private insurance firms. In these types of programs, the government will often provide a voucher to those who opt for private firms. A key policy decision is the level of this voucher, and a key input to that decision is the elasticity of enrollment in the public versus the private option with respect to the size of the voucher. We estimate this elasticity in the Medicare program, where recent work has provided remarkably little evidence on how Medicare Advantag...
-
----
-
 ## Financial Economics
 
 ### [Long-run Uncovered Interest Parity in Emerging Markets](https://www.nber.org/papers/w36052#fromrss)
@@ -92,10 +92,14 @@ Journal of Political Economy, Ahead of Print.
 
 ## Macroeconomics
 
-### [Mental Models of Fiscal Policy](https://www.nber.org/papers/w36043#fromrss)
-*Francesco Bianchi, Era Dabla-Norris, Radhika Goyal, Victoria Haver et al.* — **NBER WP**, 2026-11-30 — _Macroeconomics, Public Economics, method:RCT_
+### [The Last Mile of Monetary Policy: Inattention, Reminders, and the Refinancing Channel](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70102?af=R)
+*SHANE BYRNE, 
+KENNETH DEVINE, 
+MICHAEL KING, 
+YVONNE MCCARTHY, 
+CHRISTOPHER PALMER* — **Journal of Finance**, 2026-11-30 — _Macroeconomics_
 
-We study how individuals form expectations about fiscal adjustment. Using survey data from more than 27,000 respondents across 13 countries, we jointly elicit beliefs about current fiscal conditions, expectations of tax increases and spending cuts, and open-ended explanations for those expectations. We classify these explanations into economic mental models, political narratives, and experience-based heuristics. Respondents reporting similar fiscal conditions nevertheless form systematically different expectations of adjustment. Economic mental models are associated with stronger expectations ...
+The Journal of Finance, EarlyView.
 
 ---
 
