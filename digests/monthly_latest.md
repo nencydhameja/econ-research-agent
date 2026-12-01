@@ -1,20 +1,13 @@
-# Economics Research Digest — 2026-11-30
+# Economics Research Digest — 2026-12-01
 
-Window: last **30 days** · 30 papers across 9 fields · drawn from 2 sources.
+Window: last **30 days** · 30 papers across 10 fields · drawn from 2 sources.
 
 ## Agricultural & Environmental Economics
 
 ### [Nonwage Benefits at Small Firms: Evidence from Payroll Records](https://www.nber.org/papers/w36079#fromrss)
-*Adam Bloomfield, Nich Tremper, Sita Slavov* — **NBER WP**, 2026-11-30 — _Agricultural & Environmental Economics_
+*Adam Bloomfield, Nich Tremper, Sita Slavov* — **NBER WP**, 2026-12-01 — _Agricultural & Environmental Economics_
 
 This paper provides new evidence on nonwage benefit provision at small firms using administrative payroll-platform data for 598,549 firms from 2018 through the third quarter of 2025. We construct quarterly firm-level indicators for health-related benefits, retirement benefits, and paid leave. Benefit provision is common but far from universal: 40 percent of firms are observed with at least one main benefit category, and prevalence rises sharply with firm size and payroll scale and varies substantially across industries. Among firms whose first benefit is observed after their first observed pay...
-
----
-
-### [Designing Low Emission Zones: Theory and Evidence](https://www.nber.org/papers/w36037#fromrss)
-*Nano Barahona, Natalia Fabra, Imelda, Juan-Pablo Montero* — **NBER WP**, 2026-11-30 — _Agricultural & Environmental Economics_
-
-Low Emission Zones (LEZs), which exclude polluting vehicles from parts of a city, are spreading. Yet how their design affects welfare is poorly understood. Unlike price instruments, LEZs ration access inefficiently, imposing costs on inframarginal drivers of restricted vehicles. In our model, welfare is quasi-convex in LEZ size, yielding bang-bang principles: LEZs should be as large as possible or not implemented at all; cleaner vehicles (e.g., hybrids) could be exempt as transition technologies but later restricted, which may require planner commitment. Using new-car purchases, we find Madrid...
 
 ---
 
@@ -39,17 +32,17 @@ Journal of Political Economy, Ahead of Print.
 
 ---
 
-### [Five Facts About Stablecoins](https://www.nber.org/papers/w36038#fromrss)
-*Lin William Cong, Gordon Y. Liao, Eswar S. Prasad, Tony Zhang* — **NBER WP**, 2026-11-30 — _Business Economics & Innovation, Law & Economics_
+### [Lost in Transition: Financial Barriers to New Technologies](https://www.nber.org/papers/w36061#fromrss)
+*Philippe Aghion, Antonin Bergeaud, Maarten De Ridder, John Van Reenen* — **NBER WP**, 2026-12-01 — _Business Economics & Innovation_
 
-We document five facts about payment stablecoins using wallet-level blockchain data from 2020 to 2025. First, stablecoins serve as a transaction currency: onchain volume exceeds Bitcoin’s despite a much smaller supply, velocity has risen sharply, and transactions have shifted toward low-value transfers. Second, using transaction timing to refine exchange-based attribution, we find activity spread across the Americas, Europe, and Asia and fewer cross-regional flows than the standard method implies. Third, we estimate a structural cash-management model on the holdings data and find that the cost...
+Advanced economies are reshaped by transitions from old to new technological paradigms. These transitions rely on complementary innovations that spread new technologies across industries. What happens when a financial crisis disrupts investment in these innovations? Using a Schumpeterian endogenous growth model with financial frictions, we show that investment in new technologies is more sensitive to tighter financial conditions than investment in mature technologies. The key mechanism is path dependence: firms build expertise in the technologies they previously developed, leading young firms ...
 
 ---
 
-### [Democratizing Venture Capital: Tax Incentives and the Geographic Expansion of Startup Investing](https://www.nber.org/papers/w36039#fromrss)
-*Murillo Campello, Guilherme Junqueira* — **NBER WP**, 2026-11-30 — _Business Economics & Innovation, Labor & Demographic Economics_
+### [Food Systems and the Wealth of Nations: Food, Nitrogen, People and Power over Twelve Thousand Years](https://www.nber.org/papers/w36062#fromrss)
+*Jeffrey D. Sachs* — **NBER WP**, 2026-12-01 — _Business Economics & Innovation, Health, Education & Welfare_
 
-Can tax subsidies expand the geographic reach of startup investing? Despite decades of growth, venture capital (VC) remains concentrated in a handful of metropolitan areas, leaving most of the country with limited access to startup financing. We study the 2009–2010 enhancement of the Qualified Small Business Stock (QSBS) program, which eliminated federal capital gains taxes on investments in qualifying startups. By raising the payoff to success, the reform made riskier investments more attractive, including entry into unfamiliar markets. This incentive is especially strong for VC funds. Relati...
+For twelve thousand years, the size and distribution of humanity were set less by land area than by the means of replacing the nitrogen each harvest removed. This paper classifies food systems by how they replaced it: fallow, manure, sown legumes, flooding and paddy, human excreta and, after 1913, industrial fertilizer. It maps them on the HYDE 3.5 grid from 100 CE to 1900 and tests implied yields and densities against historical records. Population was checked mainly by high mortality, not by land scarcity. Surplus per farm household was similar across systems, but surplus per square kilomete...
 
 ---
 
@@ -74,10 +67,10 @@ Econometrica, Volume 94, Issue 6, Page 2117-2148, November 2026.
 
 ---
 
-### [Does Treating Addiction Rebuild Lives? Evidence from Buprenorphine](https://www.nber.org/papers/w36041#fromrss)
-*Sarah Eichmeyer, Aljoscha Janssen, Jonathan Zhang* — **NBER WP**, 2026-11-30 — _Health, Education & Welfare_
+### [Managing Drug Use Through Administrative Burden: Evidence from Medicaid](https://www.nber.org/papers/w36064#fromrss)
+*Abby E. Alpert, Ruochen Sun* — **NBER WP**, 2026-12-01 — _Health, Education & Welfare_
 
-Does treating addiction improve economic circumstances as well as health? Using two decades of Veterans Health Administration records on over 140,000 patients with opioid use disorder and consumer credit data, we exploit staggered facility-level buprenorphine adoption and quasi-random emergency physician assignment. A five-percentage-point increase in the share of clinicians with buprenorphine prescribing experience doubles overdose survivors’ long-term medication use and reduces two-year mortality by an estimated 3.7 percentage points. Instrumenting receipt yields a 22 percent credit score ga...
+Social safety net programs that allocate benefits to low-income individuals typically rely on administrative hurdles, rather than prices, to ration access. We study the impact of prior authorization, one of the most widely used non-price mechanisms for managing prescription drug use in Medicaid. We introduce a Regression-Discontinuity (RD) design leveraging age-based discontinuities in prior authorization restrictions to isolate its impact on utilization from other features of insurance design. Children below (or above) a certain age must obtain prior authorization for the same drugs that chil...
 
 ---
 
@@ -87,6 +80,15 @@ Does treating addiction improve economic circumstances as well as health? Using 
 *Thomas G. WollmannBoston University Questrom School of Business* — **Journal of Political Economy**, 2026-11-19 — _Industrial Organization, Political Economy_
 
 Journal of Political Economy, Ahead of Print.
+
+---
+
+## International Economics
+
+### [Trade Dynamics When Tariffs are not Tariffs](https://www.nber.org/papers/w36063#fromrss)
+*George A. Alessandria, Shafaat Yar Khan, Armen Khederlarian, Kim J. Ruhl et al.* — **NBER WP**, 2026-12-01 — _International Economics, Law & Economics_
+
+We show that the response of U.S. imports to the tariff increases in the second Trump administration depends on the legal statute used to implement the tariffs. Imports of goods that received tariff increases in 2025 under the IEEPA statute—which were subsequently refunded with interest—fell less than imports of goods tariffed under Section 232 over the same period. We argue that the smaller elasticity of imports to IEEPA tariffs can be attributed to importers placing a positive probability on a refund, thereby reducing the expected tariff used in making decisions. Consistent with this view, w...
 
 ---
 
@@ -134,6 +136,13 @@ Benjamin Moll,
 Florian Scheuer* — **Econometrica**, 2026-11-21 — _Public Economics_
 
 Econometrica, Volume 94, Issue 6, Page 1907-1949, November 2026.
+
+---
+
+### [Easy to Collect, Costly to Bear: Mobile Money Taxation and Network Spillovers in Tanzania](https://www.nber.org/papers/w36065#fromrss)
+*Youssef Benzarti, Santiago Garriga, Darío Tortarolo* — **NBER WP**, 2026-12-01 — _Public Economics_
+
+This paper provides evidence that a tax on mobile money transactions shrinks its base by a third, that the base responds to whether it is taxed rather than to how much, and that the damage spreads through the payment network to users and payments that are not taxed. First, using the complete transaction records of Tanzania's three largest providers around a levy on transfers and withdrawals introduced in July 2021, we show that the levy reduces the volume of taxed transactions by 23 percent and their average value by 13 percent relative to untaxed transactions, an elasticity of about 10. Secon...
 
 ---
 
@@ -247,12 +256,5 @@ Econometrica, Volume 94, Issue 6, Page 2193-2225, November 2026.
 Peter Hull* — **Econometrica**, 2026-11-21 — _Unclassified_
 
 Econometrica, Volume 94, Issue 6, Page 2227-2261, November 2026.
-
----
-
-### [The Emergence of a National Capital Market,1870–1940](https://www.nber.org/papers/w36040#fromrss)
-*Pawel Janas* — **NBER WP**, 2026-11-30 — _Unclassified_
-
-This article documents the integration of the American capital market with the first long-run, geolocated, firm-level record of the asset holdings of large institutional investors: over 100,000 holdings of life insurers, 1870–1940. Between 1880 and 1890 the mean distance of insurers’ bonds from home more than doubled and their home-state share fell from over half to under a quarter. The shift occurred within firms, across bond classes and charters. Mortgage lending was national wherever state law permitted it. Integration was largely complete by 1890.
 
 ---
