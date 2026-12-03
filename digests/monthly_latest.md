@@ -1,6 +1,15 @@
-# Economics Research Digest — 2026-12-02
+# Economics Research Digest — 2026-12-03
 
-Window: last **30 days** · 30 papers across 5 fields · drawn from 1 sources.
+Window: last **30 days** · 30 papers across 6 fields · drawn from 2 sources.
+
+## Agricultural & Environmental Economics
+
+### [Nonwage Benefits at Small Firms: Evidence from Payroll Records](https://www.nber.org/papers/w36079#fromrss)
+*Adam Bloomfield, Nich Tremper, Sita Slavov* — **NBER WP**, 2026-12-03 — _Agricultural & Environmental Economics_
+
+This paper provides new evidence on nonwage benefit provision at small firms using administrative payroll-platform data for 598,549 firms from 2018 through the third quarter of 2025. We construct quarterly firm-level indicators for health-related benefits, retirement benefits, and paid leave. Benefit provision is common but far from universal: 40 percent of firms are observed with at least one main benefit category, and prevalence rises sharply with firm size and payroll scale and varies substantially across industries. Among firms whose first benefit is observed after their first observed pay...
+
+---
 
 ## Business Economics & Innovation
 
@@ -248,12 +257,5 @@ Econometrica, Volume 94, Issue 6, Page 1-16, November 2026.
 *Sephorah Mangin* — **Econometrica**, 2026-11-21 — _Unclassified_
 
 Econometrica, Volume 94, Issue 6, Page 2149-2192, November 2026.
-
----
-
-### [The Social Learning Barrier](https://onlinelibrary.wiley.com/doi/10.3982/ECTA24769?af=R)
-*Florian Brandl* — **Econometrica**, 2026-11-21 — _Unclassified_
-
-Econometrica, Volume 94, Issue 6, Page 1991-2024, November 2026.
 
 ---

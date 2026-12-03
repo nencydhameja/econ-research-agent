@@ -1,4 +1,4 @@
-# Weekly Deep-Reading Queue — week of 2026-12-02
+# Weekly Deep-Reading Queue — week of 2026-12-03
 
 8 papers selected from the last 14 days. Read these carefully and decide which deserve a structured extraction.
 
