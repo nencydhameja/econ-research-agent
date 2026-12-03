@@ -1,27 +1,21 @@
 # Economics Research Digest — 2026-12-03
 
-Window: last **30 days** · 30 papers across 6 fields · drawn from 2 sources.
+Window: last **30 days** · 30 papers across 5 fields · drawn from 2 sources.
 
 ## Agricultural & Environmental Economics
+
+### [Green Capital Requirements: Prudential Regulation, Credit Allocation, and Climate Policy](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70104?af=R)
+*MARTIN OEHMKE, 
+MARCUS M. OPP* — **Journal of Finance**, 2026-12-03 — _Agricultural & Environmental Economics, Law & Economics_
+
+The Journal of Finance, EarlyView.
+
+---
 
 ### [Nonwage Benefits at Small Firms: Evidence from Payroll Records](https://www.nber.org/papers/w36079#fromrss)
 *Adam Bloomfield, Nich Tremper, Sita Slavov* — **NBER WP**, 2026-12-03 — _Agricultural & Environmental Economics_
 
 This paper provides new evidence on nonwage benefit provision at small firms using administrative payroll-platform data for 598,549 firms from 2018 through the third quarter of 2025. We construct quarterly firm-level indicators for health-related benefits, retirement benefits, and paid leave. Benefit provision is common but far from universal: 40 percent of firms are observed with at least one main benefit category, and prevalence rises sharply with firm size and payroll scale and varies substantially across industries. Among firms whose first benefit is observed after their first observed pay...
-
----
-
-## Business Economics & Innovation
-
-### [Comment on ‘Selection and Comparative Advantage in Technology Adoption’ by Tavneet Suri](https://onlinelibrary.wiley.com/doi/10.3982/ECTA21760?af=R)
-*Emilia Tjernström, 
-Dalia Ghanem, 
-Aleksandr Michuda, 
-Oscar Barriga‐Cabanillas, 
-Travis J. Lybbert, 
-Jeffrey D. Michler* — **Econometrica**, 2026-11-21 — _Business Economics & Innovation_
-
-Econometrica, Volume 94, Issue 6, Page 2319-2331, November 2026.
 
 ---
 
@@ -72,6 +66,15 @@ Journal of Political Economy, Ahead of Print.
 ---
 
 ## Unclassified
+
+### [Making Money](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70105?af=R)
+*GARY B. GORTON, 
+CHASE P. ROSS, 
+SHARON Y. ROSS* — **Journal of Finance**, 2026-12-03 — _Unclassified_
+
+The Journal of Finance, EarlyView.
+
+---
 
 ### [Do Equity and Options Markets Agree about Volatility?](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70070?af=R)
 *CARSTEN H. CHONG, 
@@ -250,12 +253,5 @@ Paul Niehaus,
 Michael Walker* — **Econometrica**, 2026-11-21 — _Unclassified_
 
 Econometrica, Volume 94, Issue 6, Page 1-16, November 2026.
-
----
-
-### [Extreme Value Theory With Heterogeneous Agents](https://onlinelibrary.wiley.com/doi/10.3982/ECTA22276?af=R)
-*Sephorah Mangin* — **Econometrica**, 2026-11-21 — _Unclassified_
-
-Econometrica, Volume 94, Issue 6, Page 2149-2192, November 2026.
 
 ---
