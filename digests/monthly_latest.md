@@ -1,4 +1,4 @@
-# Economics Research Digest — 2026-12-03
+# Economics Research Digest — 2026-12-04
 
 Window: last **30 days** · 30 papers across 5 fields · drawn from 2 sources.
 
@@ -13,7 +13,7 @@ The Journal of Finance, EarlyView.
 ---
 
 ### [Nonwage Benefits at Small Firms: Evidence from Payroll Records](https://www.nber.org/papers/w36079#fromrss)
-*Adam Bloomfield, Nich Tremper, Sita Slavov* — **NBER WP**, 2026-12-03 — _Agricultural & Environmental Economics_
+*Adam Bloomfield, Nich Tremper, Sita Slavov* — **NBER WP**, 2026-12-04 — _Agricultural & Environmental Economics_
 
 This paper provides new evidence on nonwage benefit provision at small firms using administrative payroll-platform data for 598,549 firms from 2018 through the third quarter of 2025. We construct quarterly firm-level indicators for health-related benefits, retirement benefits, and paid leave. Benefit provision is common but far from universal: 40 percent of firms are observed with at least one main benefit category, and prevalence rises sharply with firm size and payroll scale and varies substantially across industries. Among firms whose first benefit is observed after their first observed pay...
 
