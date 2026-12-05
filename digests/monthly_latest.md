@@ -67,6 +67,14 @@ Journal of Political Economy, Ahead of Print.
 
 ## Unclassified
 
+### [Higher‐Moment Risk](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70107?af=R)
+*NIELS JOACHIM GORMSEN, 
+CHRISTIAN SKOV JENSEN* — **Journal of Finance**, 2026-12-04 — _Unclassified_
+
+The Journal of Finance, EarlyView.
+
+---
+
 ### [Making Money](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70105?af=R)
 *GARY B. GORTON, 
 CHASE P. ROSS, 
@@ -242,16 +250,5 @@ Stephen J. Redding,
 Tomohiro Uchiyama* — **Econometrica**, 2026-11-21 — _Unclassified_
 
 Econometrica, Volume 94, Issue 6, Page 17-18, November 2026.
-
----
-
-### [Correction to ‘General Equilibrium Effects of Cash Transfers: Experimental Evidence From Kenya’ by Dennis Egger, Johannes Haushofer, Edward Miguel, Paul Niehaus, and Michael Walker](https://onlinelibrary.wiley.com/doi/10.3982/ECTA22886?af=R)
-*Dennis Egger, 
-Johannes Haushofer, 
-Edward Miguel, 
-Paul Niehaus, 
-Michael Walker* — **Econometrica**, 2026-11-21 — _Unclassified_
-
-Econometrica, Volume 94, Issue 6, Page 1-16, November 2026.
 
 ---
