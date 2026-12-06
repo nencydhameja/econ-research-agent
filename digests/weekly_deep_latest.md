@@ -1,4 +1,4 @@
-# Weekly Deep-Reading Queue — week of 2026-12-05
+# Weekly Deep-Reading Queue — week of 2026-12-06
 
 8 papers selected from the last 14 days. Read these carefully and decide which deserve a structured extraction.
 
@@ -29,53 +29,47 @@ Journal of Political Economy, Ahead of Print.
 
 ---
 
-## 4. Comment on ‘Selection and Comparative Advantage in Technology Adoption’ by Tavneet Suri
+## 4. The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility
 
-### [Comment on ‘Selection and Comparative Advantage in Technology Adoption’ by Tavneet Suri](https://onlinelibrary.wiley.com/doi/10.3982/ECTA21760?af=R)
-*Emilia Tjernström, 
-Dalia Ghanem, 
-Aleksandr Michuda, 
-Oscar Barriga‐Cabanillas, 
-Travis J. Lybbert, 
-Jeffrey D. Michler* — **Econometrica**, 2026-11-21 — _Business Economics & Innovation_
+### [The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility](https://www.nber.org/papers/w36069#fromrss)
+*Zachary Ward* — **NBER WP**, 2026-12-06 — _Health, Education & Welfare_
 
-Econometrica, Volume 94, Issue 6, Page 2319-2331, November 2026.
+A prominent view holds that social mobility is largely indistinguishable from genetic inheritance (Clark 2023). In this model, parents pass social status through the genes they transmit rather than the environments they provide. Differences in observed social mobility across time and place therefore reflect differences in assortative mating, heritability, and measurement error. I test thirteen predictions of this model using linked U.S. census records for over 50 million white Americans from 1850 to 1940. Most predictions fail. First, the model is internally inconsistent. Because the model mec...
 
 ---
 
-## 5. Extreme Value Theory With Heterogeneous Agents
+## 5. Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States
 
-### [Extreme Value Theory With Heterogeneous Agents](https://onlinelibrary.wiley.com/doi/10.3982/ECTA22276?af=R)
-*Sephorah Mangin* — **Econometrica**, 2026-11-21 — _Unclassified_
+### [Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States](https://www.nber.org/papers/w36075#fromrss)
+*Melissa Schettini Kearney, Riley Wilson, Alden Q. Barson* — **NBER WP**, 2026-12-06 — _method:Survey Experiment_
 
-Econometrica, Volume 94, Issue 6, Page 2149-2192, November 2026.
-
----
-
-## 6. The Social Learning Barrier
-
-### [The Social Learning Barrier](https://onlinelibrary.wiley.com/doi/10.3982/ECTA24769?af=R)
-*Florian Brandl* — **Econometrica**, 2026-11-21 — _Unclassified_
-
-Econometrica, Volume 94, Issue 6, Page 1991-2024, November 2026.
+Young adults today are much less likely to be married or have children as compared to similarly aged adults in previous decades. To shed light on these trends, we conducted a survey designed to elicit views toward marriage, children, and life priorities of nearly 8,000 adults in the United States. Survey responses reveal that among never-married adults ages 25 to 34 without children, most view marriage favorably and would like to get married, but few respondents feel a sense of urgency about doing so. A smaller share of respondents is interested in having children, and the desire to have child...
 
 ---
 
-## 7. Production Function Estimation With Factor‐Augmenting Technology: An Application to Markups
+## 6. Nonwage Benefits at Small Firms: Evidence from Payroll Records
 
-### [Production Function Estimation With Factor‐Augmenting Technology: An Application to Markups](https://onlinelibrary.wiley.com/doi/10.3982/ECTA19299?af=R)
-*Mert Demirer* — **Econometrica**, 2026-11-21 — _Unclassified_
+### [Nonwage Benefits at Small Firms: Evidence from Payroll Records](https://www.nber.org/papers/w36079#fromrss)
+*Adam Bloomfield, Nich Tremper, Sita Slavov* — **NBER WP**, 2026-12-06 — _Agricultural & Environmental Economics_
 
-Econometrica, Volume 94, Issue 6, Page 1951-1990, November 2026.
+This paper provides new evidence on nonwage benefit provision at small firms using administrative payroll-platform data for 598,549 firms from 2018 through the third quarter of 2025. We construct quarterly firm-level indicators for health-related benefits, retirement benefits, and paid leave. Benefit provision is common but far from universal: 40 percent of firms are observed with at least one main benefit category, and prevalence rises sharply with firm size and payroll scale and varies substantially across industries. Among firms whose first benefit is observed after their first observed pay...
 
 ---
 
-## 8. Intermediate Input Substitutability
+## 7. Decision Theory with Degree of Membership in the State Space
 
-### [Intermediate Input Substitutability](https://onlinelibrary.wiley.com/doi/10.3982/ECTA21141?af=R)
-*Alessandra Peter, 
-Cian Ruane* — **Econometrica**, 2026-11-21 — _Unclassified_
+### [Decision Theory with Degree of Membership in the State Space](https://www.nber.org/papers/w36082#fromrss)
+*Jeff Dominitz, Charles F. Manski* — **NBER WP**, 2026-12-06 — _Unclassified_
 
-Econometrica, Volume 94, Issue 6, Page 2049-2079, November 2026.
+Classical decision theory considers a decision maker (DM) who faces a choice set C and believes that the true state of nature s* lies in a state space S. An objective function w(∙, ∙): C × S → R¹ maps actions and states into welfare. The DM wants to maximize w(∙, s*) but does not know s*. The state space specifies a labeled set of possible states. Possibility is binary: every state in S is possible and no state outside of S is possible. Thinking that this binary perspective on possibility is too rigid, we generalize the classical theory. We begin with a universe of labeled states U and a resid...
+
+---
+
+## 8. The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation
+
+### [The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation](https://www.nber.org/papers/w36083#fromrss)
+*Oded Galor* — **NBER WP**, 2026-12-06 — _Business Economics & Innovation_
+
+Why haven't advances in AI accelerated aggregate productivity growth? Could an apparently stable balanced-growth regime conceal an impending phase transition that would trigger the Third Great Transition in human history, following the Neolithic and Industrial Revolutions? This research advances the hypothesis that the AI Revolution will unleash a phase transition in which the prevailing balanced-growth regime and its gravitational pull will vanish, while a radically faster growth trajectory will emerge as a new attractor, bringing about a profound metamorphosis of the growth process. It advan...
 
 ---
