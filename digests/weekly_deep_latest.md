@@ -65,11 +65,11 @@ Classical decision theory considers a decision maker (DM) who faces a choice set
 
 ---
 
-## 8. The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation
+## 8. The Rate of Return on an Investment to Eliminate Hepatitis C in the U.S.
 
-### [The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation](https://www.nber.org/papers/w36083#fromrss)
-*Oded Galor* — **NBER WP**, 2026-12-07 — _Business Economics & Innovation_
+### [The Rate of Return on an Investment to Eliminate Hepatitis C in the U.S.](https://www.nber.org/papers/w36097#fromrss)
+*Tomas J. Philipson, Deyu Zhang, Shumaila Abbasi, Qi Zhao et al.* — **NBER WP**, 2026-12-07 — _Health, Education & Welfare_
 
-Why haven't advances in AI accelerated aggregate productivity growth? Could an apparently stable balanced-growth regime conceal an impending phase transition that would trigger the Third Great Transition in human history, following the Neolithic and Industrial Revolutions? This research advances the hypothesis that the AI Revolution will unleash a phase transition in which the prevailing balanced-growth regime and its gravitational pull will vanish, while a radically faster growth trajectory will emerge as a new attractor, bringing about a profound metamorphosis of the growth process. It advan...
+This paper evaluates the net present value of an investment in eliminating the hepatitis C virus (HCV) in the United States. We construct 35-year projections of HCV-related medical costs and disease burden. We monetize avoided health losses and reductions in treatment and prevention expenditures under a counterfactual elimination scenario and compare these benefits to the investment costs required to achieve elimination. A ten-year national elimination program requiring approximately $134 billion would generate an estimated $23.7 trillion in societal value over 35 years, or roughly $677 billio...
 
 ---
