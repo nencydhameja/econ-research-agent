@@ -1,4 +1,4 @@
-# Economics Research Digest — 2026-12-06
+# Economics Research Digest — 2026-12-07
 
 Window: last **30 days** · 30 papers across 7 fields · drawn from 2 sources.
 
@@ -13,7 +13,7 @@ The Journal of Finance, EarlyView.
 ---
 
 ### [Nonwage Benefits at Small Firms: Evidence from Payroll Records](https://www.nber.org/papers/w36079#fromrss)
-*Adam Bloomfield, Nich Tremper, Sita Slavov* — **NBER WP**, 2026-12-06 — _Agricultural & Environmental Economics_
+*Adam Bloomfield, Nich Tremper, Sita Slavov* — **NBER WP**, 2026-12-07 — _Agricultural & Environmental Economics_
 
 This paper provides new evidence on nonwage benefit provision at small firms using administrative payroll-platform data for 598,549 firms from 2018 through the third quarter of 2025. We construct quarterly firm-level indicators for health-related benefits, retirement benefits, and paid leave. Benefit provision is common but far from universal: 40 percent of firms are observed with at least one main benefit category, and prevalence rises sharply with firm size and payroll scale and varies substantially across industries. Among firms whose first benefit is observed after their first observed pay...
 
@@ -22,14 +22,14 @@ This paper provides new evidence on nonwage benefit provision at small firms usi
 ## Business Economics & Innovation
 
 ### [Lost in Transition: Financial Barriers to New Technologies](https://www.nber.org/papers/w36061#fromrss)
-*Philippe Aghion, Antonin Bergeaud, Maarten De Ridder, John Van Reenen* — **NBER WP**, 2026-12-06 — _Business Economics & Innovation_
+*Philippe Aghion, Antonin Bergeaud, Maarten De Ridder, John Van Reenen* — **NBER WP**, 2026-12-07 — _Business Economics & Innovation_
 
 Advanced economies are reshaped by transitions from old to new technological paradigms. These transitions rely on complementary innovations that spread new technologies across industries. What happens when a financial crisis disrupts investment in these innovations? Using a Schumpeterian endogenous growth model with financial frictions, we show that investment in new technologies is more sensitive to tighter financial conditions than investment in mature technologies. The key mechanism is path dependence: firms build expertise in the technologies they previously developed, leading young firms ...
 
 ---
 
 ### [Food Systems and the Wealth of Nations: Food, Nitrogen, People and Power over Twelve Thousand Years](https://www.nber.org/papers/w36062#fromrss)
-*Jeffrey D. Sachs* — **NBER WP**, 2026-12-06 — _Business Economics & Innovation, Health, Education & Welfare_
+*Jeffrey D. Sachs* — **NBER WP**, 2026-12-07 — _Business Economics & Innovation, Health, Education & Welfare_
 
 For twelve thousand years, the size and distribution of humanity were set less by land area than by the means of replacing the nitrogen each harvest removed. This paper classifies food systems by how they replaced it: fallow, manure, sown legumes, flooding and paddy, human excreta and, after 1913, industrial fertilizer. It maps them on the HYDE 3.5 grid from 100 CE to 1900 and tests implied yields and densities against historical records. Population was checked mainly by high mortality, not by land scarcity. Surplus per farm household was similar across systems, but surplus per square kilomete...
 
@@ -48,7 +48,7 @@ The Journal of Finance, Volume 81, Issue 6, Page 3665-3712, December 2026.
 ## International Economics
 
 ### [Trade Dynamics When Tariffs are not Tariffs](https://www.nber.org/papers/w36063#fromrss)
-*George A. Alessandria, Shafaat Yar Khan, Armen Khederlarian, Kim J. Ruhl et al.* — **NBER WP**, 2026-12-06 — _International Economics, Law & Economics_
+*George A. Alessandria, Shafaat Yar Khan, Armen Khederlarian, Kim J. Ruhl et al.* — **NBER WP**, 2026-12-07 — _International Economics, Law & Economics_
 
 We show that the response of U.S. imports to the tariff increases in the second Trump administration depends on the legal statute used to implement the tariffs. Imports of goods that received tariff increases in 2025 under the IEEPA statute—which were subsequently refunded with interest—fell less than imports of goods tariffed under Section 232 over the same period. We argue that the smaller elasticity of imports to IEEPA tariffs can be attributed to importers placing a positive probability on a refund, thereby reducing the expected tariff used in making decisions. Consistent with this view, w...
 
