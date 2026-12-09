@@ -2,7 +2,17 @@
 
 8 papers selected from the last 14 days. Read these carefully and decide which deserve a structured extraction.
 
-## 1. The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility
+## 1. Eliciting Expectations
+
+### [Eliciting Expectations](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70109?af=R)
+*SAMUEL M. HARTZMARK, 
+ABIGAIL B. SUSSMAN* — **Journal of Finance**, 2026-12-09 — _Unclassified_
+
+The Journal of Finance, EarlyView.
+
+---
+
+## 2. The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility
 
 ### [The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility](https://www.nber.org/papers/w36069#fromrss)
 *Zachary Ward* — **NBER WP**, 2026-12-07 — _Health, Education & Welfare_
@@ -11,7 +21,7 @@ A prominent view holds that social mobility is largely indistinguishable from ge
 
 ---
 
-## 2. Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States
+## 3. Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States
 
 ### [Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States](https://www.nber.org/papers/w36075#fromrss)
 *Melissa Schettini Kearney, Riley Wilson, Alden Q. Barson* — **NBER WP**, 2026-12-07 — _method:Survey Experiment_
@@ -20,7 +30,7 @@ Young adults today are much less likely to be married or have children as compar
 
 ---
 
-## 3. Nonwage Benefits at Small Firms: Evidence from Payroll Records
+## 4. Nonwage Benefits at Small Firms: Evidence from Payroll Records
 
 ### [Nonwage Benefits at Small Firms: Evidence from Payroll Records](https://www.nber.org/papers/w36079#fromrss)
 *Adam Bloomfield, Nich Tremper, Sita Slavov* — **NBER WP**, 2026-12-07 — _Agricultural & Environmental Economics_
@@ -29,7 +39,7 @@ This paper provides new evidence on nonwage benefit provision at small firms usi
 
 ---
 
-## 4. Decision Theory with Degree of Membership in the State Space
+## 5. Decision Theory with Degree of Membership in the State Space
 
 ### [Decision Theory with Degree of Membership in the State Space](https://www.nber.org/papers/w36082#fromrss)
 *Jeff Dominitz, Charles F. Manski* — **NBER WP**, 2026-12-07 — _Unclassified_
@@ -38,7 +48,7 @@ Classical decision theory considers a decision maker (DM) who faces a choice set
 
 ---
 
-## 5. The Rate of Return on an Investment to Eliminate Hepatitis C in the U.S.
+## 6. The Rate of Return on an Investment to Eliminate Hepatitis C in the U.S.
 
 ### [The Rate of Return on an Investment to Eliminate Hepatitis C in the U.S.](https://www.nber.org/papers/w36097#fromrss)
 *Tomas J. Philipson, Deyu Zhang, Shumaila Abbasi, Qi Zhao et al.* — **NBER WP**, 2026-12-07 — _Health, Education & Welfare_
@@ -47,7 +57,7 @@ This paper evaluates the net present value of an investment in eliminating the h
 
 ---
 
-## 6. Do Firm Effects Add Up?
+## 7. Do Firm Effects Add Up?
 
 ### [Do Firm Effects Add Up?](https://www.nber.org/papers/w36098#fromrss)
 *Xun Huang, Thibaut Lamadon, Magne Mogstad, Daniel Wilhelm et al.* — **NBER WP**, 2026-12-07 — _Labor & Demographic Economics_
@@ -56,20 +66,11 @@ Empirical studies often use panel data to regress the wages paid to workers on f
 
 ---
 
-## 7. A Theory of Strategic Sovereignty
+## 8. A Theory of Strategic Sovereignty
 
 ### [A Theory of Strategic Sovereignty](https://www.nber.org/papers/w36106#fromrss)
 *Sultan Mehmood, Shahir Safi, Leonard Wantchekon* — **NBER WP**, 2026-12-07 — _Unclassified_
 
 Foreign powers often intervene to weaken governments they oppose. Yet visible intervention can strengthen an incumbent’s political position at home without making citizens more supportive of it. We develop a theory of strategic sovereignty to explain this paradox. Citizens with domestic grievances care not only about whether political change occurs, but also about whether that change reflects their own objectives and remains under domestic control. We separate foreign intervention into its intensity, which weakens the regime materially, and its visibility, which determines how strongly the for...
-
----
-
-## 8. Market Returns, Social Value, and the Direction of Innovation: Evidence from U.S. Biomedical R&D
-
-### [Market Returns, Social Value, and the Direction of Innovation: Evidence from U.S. Biomedical R&D](https://www.nber.org/papers/w36104#fromrss)
-*Luis Cabral, Chiara Gardenghi, Deepak Hegde, Junrui Lin* — **NBER WP**, 2026-12-07 — _Business Economics & Innovation, Health, Education & Welfare_
-
-What determines the direction of innovation when the organizations that fund it pursue different objectives? We study U.S. biomedical R&amp;D, where a private sector maximizing expected returns and a public sector maximizing social health value face the same menu of diseases and choose how much to invest in each. We construct a new disease-year panel of 85 diseases spanning 2002–2019 and estimate how much each sector values different disease attributes when making investment decisions. We find that the two sectors build systematically different investment portfolios: both favor high-burden dis...
 
 ---

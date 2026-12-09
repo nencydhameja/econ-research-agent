@@ -1,6 +1,6 @@
 # Economics Research Digest — 2026-12-09
 
-Window: last **30 days** · 30 papers across 7 fields · drawn from 2 sources.
+Window: last **30 days** · 30 papers across 6 fields · drawn from 2 sources.
 
 ## Agricultural & Environmental Economics
 
@@ -45,15 +45,6 @@ The Journal of Finance, Volume 81, Issue 6, Page 3665-3712, December 2026.
 
 ---
 
-## International Economics
-
-### [Trade Dynamics When Tariffs are not Tariffs](https://www.nber.org/papers/w36063#fromrss)
-*George A. Alessandria, Shafaat Yar Khan, Armen Khederlarian, Kim J. Ruhl et al.* — **NBER WP**, 2026-12-07 — _International Economics, Law & Economics_
-
-We show that the response of U.S. imports to the tariff increases in the second Trump administration depends on the legal statute used to implement the tariffs. Imports of goods that received tariff increases in 2025 under the IEEPA statute—which were subsequently refunded with interest—fell less than imports of goods tariffed under Section 232 over the same period. We argue that the smaller elasticity of imports to IEEPA tariffs can be attributed to importers placing a positive probability on a refund, thereby reducing the expected tariff used in making decisions. Consistent with this view, w...
-
----
-
 ## Macroeconomics
 
 ### [The Last Mile of Monetary Policy: Inattention, Reminders, and the Refinancing Channel](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70102?af=R)
@@ -91,6 +82,14 @@ Journal of Political Economy, Ahead of Print.
 ---
 
 ## Unclassified
+
+### [Eliciting Expectations](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70109?af=R)
+*SAMUEL M. HARTZMARK, 
+ABIGAIL B. SUSSMAN* — **Journal of Finance**, 2026-12-09 — _Unclassified_
+
+The Journal of Finance, EarlyView.
+
+---
 
 ### [Higher‐Moment Risk](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70107?af=R)
 *NIELS JOACHIM GORMSEN, 
