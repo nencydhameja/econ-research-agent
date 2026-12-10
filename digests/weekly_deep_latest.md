@@ -2,7 +2,28 @@
 
 8 papers selected from the last 14 days. Read these carefully and decide which deserve a structured extraction.
 
-## 1. Eliciting Expectations
+## 1. Carbon Offsets: Decarbonization or Transition‐Washing?
+
+### [Carbon Offsets: Decarbonization or Transition‐Washing?](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70108?af=R)
+*SEHOON KIM, 
+TAO LI, 
+YANBIN WU* — **Journal of Finance**, 2026-12-10 — _Unclassified_
+
+The Journal of Finance, EarlyView.
+
+---
+
+## 2. Finance and Climate Resilience: Evidence from the Long 1950s U.S. Drought
+
+### [Finance and Climate Resilience: Evidence from the Long 1950s U.S. Drought](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70103?af=R)
+*RAGHURAM G. RAJAN, 
+RODNEY RAMCHARAN* — **Journal of Finance**, 2026-12-10 — _Agricultural & Environmental Economics_
+
+The Journal of Finance, EarlyView.
+
+---
+
+## 3. Eliciting Expectations
 
 ### [Eliciting Expectations](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70109?af=R)
 *SAMUEL M. HARTZMARK, 
@@ -12,7 +33,7 @@ The Journal of Finance, EarlyView.
 
 ---
 
-## 2. The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility
+## 4. The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility
 
 ### [The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility](https://www.nber.org/papers/w36069#fromrss)
 *Zachary Ward* — **NBER WP**, 2026-12-07 — _Health, Education & Welfare_
@@ -21,7 +42,7 @@ A prominent view holds that social mobility is largely indistinguishable from ge
 
 ---
 
-## 3. Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States
+## 5. Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States
 
 ### [Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States](https://www.nber.org/papers/w36075#fromrss)
 *Melissa Schettini Kearney, Riley Wilson, Alden Q. Barson* — **NBER WP**, 2026-12-07 — _method:Survey Experiment_
@@ -30,7 +51,7 @@ Young adults today are much less likely to be married or have children as compar
 
 ---
 
-## 4. Nonwage Benefits at Small Firms: Evidence from Payroll Records
+## 6. Nonwage Benefits at Small Firms: Evidence from Payroll Records
 
 ### [Nonwage Benefits at Small Firms: Evidence from Payroll Records](https://www.nber.org/papers/w36079#fromrss)
 *Adam Bloomfield, Nich Tremper, Sita Slavov* — **NBER WP**, 2026-12-07 — _Agricultural & Environmental Economics_
@@ -39,7 +60,7 @@ This paper provides new evidence on nonwage benefit provision at small firms usi
 
 ---
 
-## 5. Decision Theory with Degree of Membership in the State Space
+## 7. Decision Theory with Degree of Membership in the State Space
 
 ### [Decision Theory with Degree of Membership in the State Space](https://www.nber.org/papers/w36082#fromrss)
 *Jeff Dominitz, Charles F. Manski* — **NBER WP**, 2026-12-07 — _Unclassified_
@@ -48,29 +69,11 @@ Classical decision theory considers a decision maker (DM) who faces a choice set
 
 ---
 
-## 6. The Rate of Return on an Investment to Eliminate Hepatitis C in the U.S.
+## 8. The Rate of Return on an Investment to Eliminate Hepatitis C in the U.S.
 
 ### [The Rate of Return on an Investment to Eliminate Hepatitis C in the U.S.](https://www.nber.org/papers/w36097#fromrss)
 *Tomas J. Philipson, Deyu Zhang, Shumaila Abbasi, Qi Zhao et al.* — **NBER WP**, 2026-12-07 — _Health, Education & Welfare_
 
 This paper evaluates the net present value of an investment in eliminating the hepatitis C virus (HCV) in the United States. We construct 35-year projections of HCV-related medical costs and disease burden. We monetize avoided health losses and reductions in treatment and prevention expenditures under a counterfactual elimination scenario and compare these benefits to the investment costs required to achieve elimination. A ten-year national elimination program requiring approximately $134 billion would generate an estimated $23.7 trillion in societal value over 35 years, or roughly $677 billio...
-
----
-
-## 7. Do Firm Effects Add Up?
-
-### [Do Firm Effects Add Up?](https://www.nber.org/papers/w36098#fromrss)
-*Xun Huang, Thibaut Lamadon, Magne Mogstad, Daniel Wilhelm et al.* — **NBER WP**, 2026-12-07 — _Labor & Demographic Economics_
-
-Empirical studies often use panel data to regress the wages paid to workers on fixed effects for the identities of the workers and the firms in which they work. Despite the ubiquity of these regressions, the appropriate interpretation of the resulting firm effect estimates remains elusive. We provide necessary and sufficient conditions for firm effect estimates to accurately describe the wage changes that accompany the mobility of workers between firms. We also show the additional assumptions needed for firm effects estimates to be interpreted as the causal wage effects of a randomly drawn wor...
-
----
-
-## 8. A Theory of Strategic Sovereignty
-
-### [A Theory of Strategic Sovereignty](https://www.nber.org/papers/w36106#fromrss)
-*Sultan Mehmood, Shahir Safi, Leonard Wantchekon* — **NBER WP**, 2026-12-07 — _Unclassified_
-
-Foreign powers often intervene to weaken governments they oppose. Yet visible intervention can strengthen an incumbent’s political position at home without making citizens more supportive of it. We develop a theory of strategic sovereignty to explain this paradox. Citizens with domestic grievances care not only about whether political change occurs, but also about whether that change reflects their own objectives and remains under domestic control. We separate foreign intervention into its intensity, which weakens the regime materially, and its visibility, which determines how strongly the for...
 
 ---
