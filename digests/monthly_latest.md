@@ -1,4 +1,4 @@
-# Economics Research Digest — 2026-12-11
+# Economics Research Digest — 2026-12-12
 
 Window: last **30 days** · 30 papers across 5 fields · drawn from 2 sources.
 
@@ -52,6 +52,13 @@ The Journal of Finance, EarlyView.
 
 ## Political Economy
 
+### [Strategic Wishful Thinking: Implications for Forecasts](https://www.journals.uchicago.edu/doi/abs/10.1086/743916?af=R)
+*Snehal BanerjeeJesse DavisNaveen GondhiUniversity of Michigan–Ann ArborUniversity of North Carolina at Chapel HillINSEAD* — **Journal of Political Economy**, 2026-12-11 — _Political Economy_
+
+Journal of Political Economy, Ahead of Print.
+
+---
+
 ### [Who Values Democracy?](https://www.journals.uchicago.edu/doi/abs/10.1086/743899?af=R)
 *Max MillerHarvard Business School* — **Journal of Political Economy**, 2026-11-24 — _Political Economy_
 
@@ -61,13 +68,6 @@ Journal of Political Economy, Ahead of Print.
 
 ### [The Economic Dynamics of City Structure: Evidence from Hiroshima’s Recovery](https://www.journals.uchicago.edu/doi/abs/10.1086/743334?af=R)
 *Kohei TakedaAtsushi YamagishiNational University of Singapore and Centre for Economic PerformanceTohoku University* — **Journal of Political Economy**, 2026-11-24 — _Political Economy_
-
-Journal of Political Economy, Ahead of Print.
-
----
-
-### [Not Learning from Others](https://www.journals.uchicago.edu/doi/abs/10.1086/743914?af=R)
-*John J. ConlonMalavika ManiGautam RaoMatthew RidleyFrank SchilbachOhio State UniversityUniversity of WarwickUniversity of California, Berkeley, and National Bureau of Economic ResearchUniversity of WarwickMassachusetts Institute of Technology and National Bureau of Economic Research* — **Journal of Political Economy**, 2026-11-24 — _Political Economy_
 
 Journal of Political Economy, Ahead of Print.
 
