@@ -66,14 +66,15 @@ Journal of Political Economy, Ahead of Print.
 
 ---
 
-### [The Economic Dynamics of City Structure: Evidence from Hiroshima’s Recovery](https://www.journals.uchicago.edu/doi/abs/10.1086/743334?af=R)
-*Kohei TakedaAtsushi YamagishiNational University of Singapore and Centre for Economic PerformanceTohoku University* — **Journal of Political Economy**, 2026-11-24 — _Political Economy_
+## Unclassified
 
-Journal of Political Economy, Ahead of Print.
+### [Demand in the Option Market and the Pricing Kernel](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70101?af=R)
+*CAIO ALMEIDA, 
+GUSTAVO FREIRE* — **Journal of Finance**, 2026-12-12 — _Unclassified_
+
+The Journal of Finance, EarlyView.
 
 ---
-
-## Unclassified
 
 ### [Carbon Offsets: Decarbonization or Transition‐Washing?](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70108?af=R)
 *SEHOON KIM, 

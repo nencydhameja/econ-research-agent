@@ -11,7 +11,17 @@ Journal of Political Economy, Ahead of Print.
 
 ---
 
-## 2. Carbon Offsets: Decarbonization or Transition‐Washing?
+## 2. Demand in the Option Market and the Pricing Kernel
+
+### [Demand in the Option Market and the Pricing Kernel](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70101?af=R)
+*CAIO ALMEIDA, 
+GUSTAVO FREIRE* — **Journal of Finance**, 2026-12-12 — _Unclassified_
+
+The Journal of Finance, EarlyView.
+
+---
+
+## 3. Carbon Offsets: Decarbonization or Transition‐Washing?
 
 ### [Carbon Offsets: Decarbonization or Transition‐Washing?](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70108?af=R)
 *SEHOON KIM, 
@@ -22,7 +32,7 @@ The Journal of Finance, EarlyView.
 
 ---
 
-## 3. Finance and Climate Resilience: Evidence from the Long 1950s U.S. Drought
+## 4. Finance and Climate Resilience: Evidence from the Long 1950s U.S. Drought
 
 ### [Finance and Climate Resilience: Evidence from the Long 1950s U.S. Drought](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70103?af=R)
 *RAGHURAM G. RAJAN, 
@@ -32,7 +42,7 @@ The Journal of Finance, EarlyView.
 
 ---
 
-## 4. Eliciting Expectations
+## 5. Eliciting Expectations
 
 ### [Eliciting Expectations](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70109?af=R)
 *SAMUEL M. HARTZMARK, 
@@ -42,7 +52,7 @@ The Journal of Finance, EarlyView.
 
 ---
 
-## 5. The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility
+## 6. The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility
 
 ### [The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility](https://www.nber.org/papers/w36069#fromrss)
 *Zachary Ward* — **NBER WP**, 2026-12-07 — _Health, Education & Welfare_
@@ -51,7 +61,7 @@ A prominent view holds that social mobility is largely indistinguishable from ge
 
 ---
 
-## 6. Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States
+## 7. Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States
 
 ### [Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States](https://www.nber.org/papers/w36075#fromrss)
 *Melissa Schettini Kearney, Riley Wilson, Alden Q. Barson* — **NBER WP**, 2026-12-07 — _method:Survey Experiment_
@@ -60,20 +70,11 @@ Young adults today are much less likely to be married or have children as compar
 
 ---
 
-## 7. Nonwage Benefits at Small Firms: Evidence from Payroll Records
+## 8. Nonwage Benefits at Small Firms: Evidence from Payroll Records
 
 ### [Nonwage Benefits at Small Firms: Evidence from Payroll Records](https://www.nber.org/papers/w36079#fromrss)
 *Adam Bloomfield, Nich Tremper, Sita Slavov* — **NBER WP**, 2026-12-07 — _Agricultural & Environmental Economics_
 
 This paper provides new evidence on nonwage benefit provision at small firms using administrative payroll-platform data for 598,549 firms from 2018 through the third quarter of 2025. We construct quarterly firm-level indicators for health-related benefits, retirement benefits, and paid leave. Benefit provision is common but far from universal: 40 percent of firms are observed with at least one main benefit category, and prevalence rises sharply with firm size and payroll scale and varies substantially across industries. Among firms whose first benefit is observed after their first observed pay...
-
----
-
-## 8. Decision Theory with Degree of Membership in the State Space
-
-### [Decision Theory with Degree of Membership in the State Space](https://www.nber.org/papers/w36082#fromrss)
-*Jeff Dominitz, Charles F. Manski* — **NBER WP**, 2026-12-07 — _Unclassified_
-
-Classical decision theory considers a decision maker (DM) who faces a choice set C and believes that the true state of nature s* lies in a state space S. An objective function w(∙, ∙): C × S → R¹ maps actions and states into welfare. The DM wants to maximize w(∙, s*) but does not know s*. The state space specifies a labeled set of possible states. Possibility is binary: every state in S is possible and no state outside of S is possible. Thinking that this binary perspective on possibility is too rigid, we generalize the classical theory. We begin with a universe of labeled states U and a resid...
 
 ---
