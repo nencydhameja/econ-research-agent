@@ -11,70 +11,65 @@ Journal of Political Economy, Ahead of Print.
 
 ---
 
-## 2. Demand in the Option Market and the Pricing Kernel
+## 2. The What and How of Measuring Digital Platform Work
 
-### [Demand in the Option Market and the Pricing Kernel](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70101?af=R)
-*CAIO ALMEIDA, 
-GUSTAVO FREIRE* — **Journal of Finance**, 2026-12-12 — _Unclassified_
+### [The What and How of Measuring Digital Platform Work](https://www.nber.org/papers/w36120#fromrss)
+*Anne Polivka* — **NBER WP**, 2026-12-16 — _Labor & Demographic Economics_
 
-The Journal of Finance, EarlyView.
-
----
-
-## 3. Carbon Offsets: Decarbonization or Transition‐Washing?
-
-### [Carbon Offsets: Decarbonization or Transition‐Washing?](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70108?af=R)
-*SEHOON KIM, 
-TAO LI, 
-YANBIN WU* — **Journal of Finance**, 2026-12-10 — _Unclassified_
-
-The Journal of Finance, EarlyView.
+The rapid expansion of digital technologies and online platforms has transformed labor markets, creating new forms of digitally mediated work commonly described as digital platform employment (DPE). Despite growing scholarly, policy, and public interest in platform work, there remains no widely accepted definition of what constitutes a digital platform worker. As a result, estimates of the size and characteristics of the platform workforce vary substantially across studies, institutions, and countries, limiting comparability and complicating efforts to assess its economic significance and info...
 
 ---
 
-## 4. Finance and Climate Resilience: Evidence from the Long 1950s U.S. Drought
+## 3. The Effects of Teacher-Facing Generative AI: National K-12 Evidence
 
-### [Finance and Climate Resilience: Evidence from the Long 1950s U.S. Drought](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70103?af=R)
-*RAGHURAM G. RAJAN, 
-RODNEY RAMCHARAN* — **Journal of Finance**, 2026-12-10 — _Agricultural & Environmental Economics_
+### [The Effects of Teacher-Facing Generative AI: National K-12 Evidence](https://www.nber.org/papers/w36146#fromrss)
+*Christopher Campos, Eric Chyn, Ryan Lee, John Singleton* — **NBER WP**, 2026-12-16 — _Health, Education & Welfare_
 
-The Journal of Finance, EarlyView.
-
----
-
-## 5. Eliciting Expectations
-
-### [Eliciting Expectations](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70109?af=R)
-*SAMUEL M. HARTZMARK, 
-ABIGAIL B. SUSSMAN* — **Journal of Finance**, 2026-12-09 — _Unclassified_
-
-The Journal of Finance, EarlyView.
+Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects on student learning remain uncertain. We provide the first nationwide evidence on the effects of school district adoption of teacher-facing AI platforms on student achievement. Using newly collected procurement records linked to school-level achievement, we estimate impacts relying on variation in adoption timing in a staggered difference-indifferences framework. We find that district adoption increases achievement in both mathematics and English language arts, with gains reaching 0.066 ...
 
 ---
 
-## 6. The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility
+## 4. Public Paid Leave and Private Benefits: Evidence on Crowd-Out and Welfare
 
-### [The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility](https://www.nber.org/papers/w36069#fromrss)
-*Zachary Ward* — **NBER WP**, 2026-12-07 — _Health, Education & Welfare_
+### [Public Paid Leave and Private Benefits: Evidence on Crowd-Out and Welfare](https://www.nber.org/papers/w36115#fromrss)
+*Johanna Catherine Maclean, Stefan Pichler, Nicolas R. Ziebarth* — **NBER WP**, 2026-12-16 — _Health, Education & Welfare, method:DiD_
 
-A prominent view holds that social mobility is largely indistinguishable from genetic inheritance (Clark 2023). In this model, parents pass social status through the genes they transmit rather than the environments they provide. Differences in observed social mobility across time and place therefore reflect differences in assortative mating, heritability, and measurement error. I test thirteen predictions of this model using linked U.S. census records for over 50 million white Americans from 1850 to 1940. Most predictions fail. First, the model is internally inconsistent. Because the model mec...
-
----
-
-## 7. Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States
-
-### [Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States](https://www.nber.org/papers/w36075#fromrss)
-*Melissa Schettini Kearney, Riley Wilson, Alden Q. Barson* — **NBER WP**, 2026-12-07 — _method:Survey Experiment_
-
-Young adults today are much less likely to be married or have children as compared to similarly aged adults in previous decades. To shed light on these trends, we conducted a survey designed to elicit views toward marriage, children, and life priorities of nearly 8,000 adults in the United States. Survey responses reveal that among never-married adults ages 25 to 34 without children, most view marriage favorably and would like to get married, but few respondents feel a sense of urgency about doing so. A smaller share of respondents is interested in having children, and the desire to have child...
+The United States is one of the few high-income countries without a national paid leave program. Since 2017, ten U.S. states and the District of Columbia have enacted paid family and medical leave (PFML) programs, financed through payroll taxes. Do firms adjust their fringe benefits when such social insurance is introduced? We use restricted-use, representative firm-job-level data from the National Compensation Survey for 2009-2023 and estimate staggered difference-in-differences models that exploit the start of PFML benefits in D.C., Washington, Massachusetts, and Connecticut between 2020 and...
 
 ---
 
-## 8. Nonwage Benefits at Small Firms: Evidence from Payroll Records
+## 5. Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement
 
-### [Nonwage Benefits at Small Firms: Evidence from Payroll Records](https://www.nber.org/papers/w36079#fromrss)
-*Adam Bloomfield, Nich Tremper, Sita Slavov* — **NBER WP**, 2026-12-07 — _Agricultural & Environmental Economics_
+### [Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement](https://www.nber.org/papers/w36129#fromrss)
+*Ryan E. Kessler, Dmitry Taubinsky* — **NBER WP**, 2026-12-16 — _method:Natural Experiment_
 
-This paper provides new evidence on nonwage benefit provision at small firms using administrative payroll-platform data for 598,549 firms from 2018 through the third quarter of 2025. We construct quarterly firm-level indicators for health-related benefits, retirement benefits, and paid leave. Benefit provision is common but far from universal: 40 percent of firms are observed with at least one main benefit category, and prevalence rises sharply with firm size and payroll scale and varies substantially across industries. Among firms whose first benefit is observed after their first observed pay...
+Evaluating product changes using A/B tests, conjoint analyses, and quasi-experiments is time consuming, expensive, and often still leaves a meaningful margin for error. We develop a statistical framework for using auxiliary forecasts, such as those produced by agentic AI, to augment these empirical analyses. We characterize the optimal use of the forecasts, both in isolation and in combination with empirical estimates. To compare the value of different forecasting methodologies, we introduce forecast information as the fraction of the variation in the forecasts attributable to the underlying t...
+
+---
+
+## 6. In Heels and Backwards: The Economic Cost of Women Doing More for Less
+
+### [In Heels and Backwards: The Economic Cost of Women Doing More for Less](https://www.nber.org/papers/w36123#fromrss)
+*David Autor, Simen Markussen, Martin Nybom, Pascual Restrepo et al.* — **NBER WP**, 2026-12-16 — _Unclassified_
+
+Canonical models of gender misallocation predict women will be positively selected in occupations where barriers are high but negatively selected where barriers are low. Instead, Norwegian and Swedish data on cognitive ability, measured from male relatives' military conscription tests, show that women in 1970 were cognitively overqualified across most jobs, exceeding men in the same occupations by $0.21σ in Norway and $0.18σ in Sweden, a gap that had vanished by 2020. We argue this overqualification reflects gender barriers that were highest in the most cognitively demanding occupations, creat...
+
+---
+
+## 7. The Labor Market Costs of Mental Health: Evidence from Depression, Anxiety, and Self-harm
+
+### [The Labor Market Costs of Mental Health: Evidence from Depression, Anxiety, and Self-harm](https://www.nber.org/papers/w36137#fromrss)
+*Emily Cuddy, Ronja Helénsdotter, Elisa Jácome, Asenat Mantovani* — **NBER WP**, 2026-12-16 — _Health, Education & Welfare, Labor & Demographic Economics, method:Natural Experiment_
+
+Depression and anxiety are among the leading causes of disability worldwide, yet causal evidence on their labor market consequences is scarce. Using Swedish administrative data linking health, social insurance, and employment records, we estimate the labor market costs of severe depression, anxiety, and self-harm. Leveraging the unpredictability in the timing of acute deterioration, we compare individuals hospitalized for these conditions to individuals hospitalized for the same conditions several years later. Mental health crises reduce employment by 13 percent and earnings by 22 percent over...
+
+---
+
+## 8. Do Recreational Marijuana Laws Ignite Youth Vaping?
+
+### [Do Recreational Marijuana Laws Ignite Youth Vaping?](https://www.nber.org/papers/w36134#fromrss)
+*Joaquin Arellanes, Anthony Chuo, Dhaval M. Dave, Joseph J. Sabia* — **NBER WP**, 2026-12-16 — _Law & Economics, method:DiD_
+
+Recreational marijuana laws (RMLs) legalize marijuana access for adults while adolescents remain prohibited from purchasing the product, raising an important question about how adult-use legalization affects underage consumers and related substance markets. Using 2015–2023 State Youth Risk Behavior Surveillance System data and a generalized difference-in-differences framework, we find no evidence that RMLs increase youth use of electronic nicotine delivery systems (ENDS). Instead, RML adoption is followed by lagged reductions in male nicotine vaping, concentrated in states and periods permitti...
 
 ---
