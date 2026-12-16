@@ -1,4 +1,4 @@
-# Economics Research Digest — 2026-12-15
+# Economics Research Digest — 2026-12-16
 
 Window: last **30 days** · 30 papers across 5 fields · drawn from 2 sources.
 
