@@ -1,4 +1,4 @@
-# Weekly Deep-Reading Queue — week of 2026-12-20
+# Weekly Deep-Reading Queue — week of 2026-12-21
 
 8 papers selected from the last 14 days. Read these carefully and decide which deserve a structured extraction.
 
@@ -47,29 +47,29 @@ Journal of Political Economy, Ahead of Print.
 
 ---
 
-## 6. The What and How of Measuring Digital Platform Work
+## 6. Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship
 
-### [The What and How of Measuring Digital Platform Work](https://www.nber.org/papers/w36120#fromrss)
-*Anne Polivka* — **NBER WP**, 2026-12-20 — _Labor & Demographic Economics_
+### [Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship](https://www.nber.org/papers/w36158#fromrss)
+*Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen et al.* — **NBER WP**, 2026-12-21 — _Business Economics & Innovation_
 
-The rapid expansion of digital technologies and online platforms has transformed labor markets, creating new forms of digitally mediated work commonly described as digital platform employment (DPE). Despite growing scholarly, policy, and public interest in platform work, there remains no widely accepted definition of what constitutes a digital platform worker. As a result, estimates of the size and characteristics of the platform workforce vary substantially across studies, institutions, and countries, limiting comparability and complicating efforts to assess its economic significance and info...
-
----
-
-## 7. The Effects of Teacher-Facing Generative AI: National K-12 Evidence
-
-### [The Effects of Teacher-Facing Generative AI: National K-12 Evidence](https://www.nber.org/papers/w36146#fromrss)
-*Christopher Campos, Eric Chyn, Ryan Lee, John Singleton* — **NBER WP**, 2026-12-20 — _Health, Education & Welfare_
-
-Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects on student learning remain uncertain. We provide the first nationwide evidence on the effects of school district adoption of teacher-facing AI platforms on student achievement. Using newly collected procurement records linked to school-level achievement, we estimate impacts relying on variation in adoption timing in a staggered difference-indifferences framework. We find that district adoption increases achievement in both mathematics and English language arts, with gains reaching 0.066 ...
+We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth firms—vary sharply by parental background and childhood location. We investigate the sources of these differences by analyzing three key components of the pipeline to entrepreneurship: financial capital at startup, early-career labor market experience, and pre-labor-market childhood environment. We identify the causal effect of financial capital using v...
 
 ---
 
-## 8. Public Paid Leave and Private Benefits: Evidence on Crowd-Out and Welfare
+## 7. A Theory of Complexity Aversion
 
-### [Public Paid Leave and Private Benefits: Evidence on Crowd-Out and Welfare](https://www.nber.org/papers/w36115#fromrss)
-*Johanna Catherine Maclean, Stefan Pichler, Nicolas R. Ziebarth* — **NBER WP**, 2026-12-20 — _Health, Education & Welfare, method:DiD_
+### [A Theory of Complexity Aversion](https://www.nber.org/papers/w36160#fromrss)
+*Xavier Gabaix* — **NBER WP**, 2026-12-21 — _Macroeconomics, Microeconomics, method:Theory_
 
-The United States is one of the few high-income countries without a national paid leave program. Since 2017, ten U.S. states and the District of Columbia have enacted paid family and medical leave (PFML) programs, financed through payroll taxes. Do firms adjust their fringe benefits when such social insurance is introduced? We use restricted-use, representative firm-job-level data from the National Compensation Survey for 2009-2023 and estimate staggered difference-in-differences models that exploit the start of PFML benefits in D.C., Washington, Massachusetts, and Connecticut between 2020 and...
+This paper proposes a tractable model of “complexity aversion.” The key ingredient is first-order complexity aversion: when people know they are making a mistake because the situation is complex, they experience dread—a utility loss proportional to the expected size of the error in their action. This adds a new complexity-aversion term to the traditional utility function, governed by a single parameter that appears to be portable across contexts. This simple enrichment has a range of implications, which I illustrate: (i) Whereas the traditional model predicts that contracts should be indexed t...
+
+---
+
+## 8. Numerators and Denominators: The Return to Work and the Labor Supply Elasticities of Unmarried Mothers
+
+### [Numerators and Denominators: The Return to Work and the Labor Supply Elasticities of Unmarried Mothers](https://www.nber.org/papers/w36157#fromrss)
+*Jacob Bastian* — **NBER WP**, 2026-12-21 — _Business Economics & Innovation, Health, Education & Welfare, Labor & Demographic Economics, Public Economics, method:Natural Experiment_
+
+Labor supply elasticities for unmarried mothers drive the predicted employment and poverty effects of tax and transfer reforms, but the values drawn from five decades of Earned Income Tax Credit (EITC) expansions range from about 0.25 to above 1. Much of this range reflects how the change in work incentives is measured. For the 1975, 1986, 1993–1996, and 2009 expansions, I construct the change in the return to work from all federal tax changes and from the cash welfare and Food Stamps that nonworkers reported receiving, and I find that the EITC accounts for less than half of it in every expans...
 
 ---

@@ -1,6 +1,6 @@
-# Economics Research Digest — 2026-12-20
+# Economics Research Digest — 2026-12-21
 
-Window: last **30 days** · 30 papers across 9 fields · drawn from 2 sources.
+Window: last **30 days** · 30 papers across 7 fields · drawn from 2 sources.
 
 ## Agricultural & Environmental Economics
 
@@ -12,88 +12,102 @@ The Journal of Finance, EarlyView.
 
 ---
 
-### [Structural Transformation of Land and the Carbon Balance](https://www.nber.org/papers/w36119#fromrss)
-*Nicolas Coeurdacier, Cécile Gaubert, Emeric Henry* — **NBER WP**, 2026-12-20 — _Agricultural & Environmental Economics, Business Economics & Innovation_
+### [Who Benefits from U.S. Permitting Reform?](https://www.nber.org/papers/w36147#fromrss)
+*Kyle C. Meng, Ivan Rudik* — **NBER WP**, 2026-12-21 — _Agricultural & Environmental Economics_
 
-Structural transformation reallocates not only labor but also land, across agriculture, cities, and forests. This reshapes the carbon balance of the economy. We develop a quantitative spatial model in which agriculture, cities, and forestry compete for land, and calibrate it to newly assembled data for France covering 1950–2020 and approximately 1,500 regions. In the model, higher agricultural productivity raises a location's farmland in the cross-section, but lowers it economy-wide once prices adjust. As agricultural productivity increases in the aggregate, land leaves farming, forests expand...
-
----
-
-### [The Effects of Exposure to Waterborne Lead on AFQT Scores](https://www.nber.org/papers/w36128#fromrss)
-*Joseph P. Ferrie, Bhashkar Mazumder, Karl Schulze* — **NBER WP**, 2026-12-20 — _Agricultural & Environmental Economics_
-
-Lead pipes are much more likely to contaminate drinking water at both very high (low acidity) and very low (high acidity) levels of pH. We exploit differences in water chemistry across cities with historical lead piping to identify the causal effects of waterborne lead exposure on cognitive ability. Combining historical piping and pH measurement data with the AFQT scores of the universe of applicants to the US military from 1976 to 1991, we find that childhood exposure to lead pipes in cities with extreme pH levels lowers AFQT scores by at least 1.3 percentiles. By contrast, differences in wat...
+The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) aims to accelerate U.S. energy infrastructure through sweeping reforms to federal permitting. The breadth and complexity of these reforms make their net energy and climate con-sequences difficult to assess. This study estimates BAAJA’s impact across the energy supply chain as revealed by market expectations. Using prediction and stock market prices, we estimate the winners and losers of BAAJA among U.S. publicly listed firms. We find BAAJA increases the value of utilities, power generators, power equipment and construction firm...
 
 ---
 
 ## Business Economics & Innovation
 
-### [The Shape of Beliefs: Forecast Skewness and Treasury Bonds](https://www.nber.org/papers/w36127#fromrss)
-*Adem Atmaz, Michael D. Bauer, Andrea M. Buffa, Mikhail Chernov* — **NBER WP**, 2026-12-20 — _Business Economics & Innovation_
+### [On the Sharing of New Knowledge through Academic Journals](https://www.nber.org/papers/w36148#fromrss)
+*Lorenzo Ductor, Marcel Fafchamps, Sanjeev Goyal, Fulin Guo* — **NBER WP**, 2026-12-21 — _Business Economics & Innovation_
 
-We study how asymmetry in the cross-section of investor beliefs affects Treasury prices and risk premia. Survey forecasts reveal substantial variation in skewness, largely independent of consensus and disagreement. We develop a dynamic equilibrium model in which the mean, variance, and skewness of expected consumption growth are distinct state variables. In equilibrium, belief skewness translates into skewness of interest-rate forecasts and captures information distinct from the time-series skewness of interest rates. The model predicts that higher cross-sectional skewness lowers short rates a...
+New ideas come from combining existing ones, so growth depends on whether knowledge reaches those who can use it. We use citation networks for two million articles in six disciplines (economics, physics, mathematics, political science, sociology and psychology) over 1970–2022 to study the role of academic journals in knowledge diffusion. We establish five novel stylized facts about the role of general vs field journals in these disciplines. One, we show that general journals exhibit greater cross-fertilization: their articles are cited by a more diverse set of fields than comparable articles i...
+
+---
+
+### [Conduct in U.S. Labor Markets](https://www.nber.org/papers/w36153#fromrss)
+*Michael Rubens, Bradley Setzler, Chen Yeh* — **NBER WP**, 2026-12-21 — _Business Economics & Innovation, Labor & Demographic Economics_
+
+A consensus has emerged that many labor markets are not perfectly competitive. What assumption replaces perfect competition? We develop a scalable framework for testing which labor market conduct best fits the data. Our approach distinguishes among perfect competition, monopsonistic competition, oligopsonistic competition, full collusion, and partial collusion, which combines oligopsonistic and collusive elements. It is scalable in that it can be applied market by market in administrative data using only five commonly-available variables: employment, wages, revenues, a market identifier, and a...
+
+---
+
+### [Numerators and Denominators: The Return to Work and the Labor Supply Elasticities of Unmarried Mothers](https://www.nber.org/papers/w36157#fromrss)
+*Jacob Bastian* — **NBER WP**, 2026-12-21 — _Business Economics & Innovation, Health, Education & Welfare, Labor & Demographic Economics, Public Economics, method:Natural Experiment_
+
+Labor supply elasticities for unmarried mothers drive the predicted employment and poverty effects of tax and transfer reforms, but the values drawn from five decades of Earned Income Tax Credit (EITC) expansions range from about 0.25 to above 1. Much of this range reflects how the change in work incentives is measured. For the 1975, 1986, 1993–1996, and 2009 expansions, I construct the change in the return to work from all federal tax changes and from the cash welfare and Food Stamps that nonworkers reported receiving, and I find that the EITC accounts for less than half of it in every expans...
+
+---
+
+### [Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship](https://www.nber.org/papers/w36158#fromrss)
+*Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen et al.* — **NBER WP**, 2026-12-21 — _Business Economics & Innovation_
+
+We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth firms—vary sharply by parental background and childhood location. We investigate the sources of these differences by analyzing three key components of the pipeline to entrepreneurship: financial capital at startup, early-career labor market experience, and pre-labor-market childhood environment. We identify the causal effect of financial capital using v...
+
+---
+
+### [Regulatory Capability and FinTech Innovation](https://www.nber.org/papers/w36162#fromrss)
+*Murillo Campello, Lin William Cong, Diemo Dietrich* — **NBER WP**, 2026-12-21 — _Business Economics & Innovation_
+
+We show how regulatory expertise and funding shape innovation arising from disruptive technologies. Firms choose whether to invest in innovation, while regulators allocate resources into learning about new technologies. Regulators’ expertise and funding can reinforce each other in producing information yet offset each other’s effects on approval rates and innovation effort. When scrutiny is rationed, identical firms may follow different paths, yielding equilibria with and without innovation. A shared regulatory budget links independent projects, with a firm that moves first receiving more scru...
+
+---
+
+## General Economics & Methodology
+
+### [Measuring Hidden Inter-dependence: A Conceptual Framework and an Application to US-China Linkages](https://www.nber.org/papers/w36163#fromrss)
+*Kun Cai, Zhi Wang, Shang-Jin Wei, Kunfu Zhu* — **NBER WP**, 2026-12-21 — _General Economics & Methodology, International Economics_
+
+A decline in direct bilateral trade need not imply a comparable reduction in supply-chain dependence. This paper develops a conceptual framework and an accounting methodology for measuring directional bilateral dependence in global supply chains. The framework defines dependence at three positions in the production network, namely upstream production, downstream markets and final absorption, and decomposes each into four additive components that are trade-related or ownership-linked and direct or third-country-mediated, with a common denominator and mediator-specific contributions that sum exa...
 
 ---
 
 ## Health, Education & Welfare
 
-### [Optimal Dose Stretching Under Vaccine Supply Constraints](https://www.nber.org/papers/w36111#fromrss)
-*Michael Kremer, Christopher M. Snyder, Witold Więcek* — **NBER WP**, 2026-12-20 — _Health, Education & Welfare_
+### [Decision Assistance and Steering in Health Insurance](https://www.nber.org/papers/w36149#fromrss)
+*Ian McCarthy, Evan Saltzman* — **NBER WP**, 2026-12-21 — _Health, Education & Welfare, method:Structural_
 
-The urgency to quell an epidemic by vaccinating a large population as quickly as possible can lead to shortages, which can be alleviated with fractional doses. Using a tractable model capturing the essence of more complex epidemiological studies, we show how the optimal dose varies with the scarcity of supplies, shape of the dose-response function, and extent of side effects and other vaccination costs. Quantitative results from a dynamic epidemiological model, allowing mortality and disease transmission to vary by age, calibrated to Covid-19 parameters, suggests fractional dosing can reduce m...
-
----
-
-### [Public Paid Leave and Private Benefits: Evidence on Crowd-Out and Welfare](https://www.nber.org/papers/w36115#fromrss)
-*Johanna Catherine Maclean, Stefan Pichler, Nicolas R. Ziebarth* — **NBER WP**, 2026-12-20 — _Health, Education & Welfare, method:DiD_
-
-The United States is one of the few high-income countries without a national paid leave program. Since 2017, ten U.S. states and the District of Columbia have enacted paid family and medical leave (PFML) programs, financed through payroll taxes. Do firms adjust their fringe benefits when such social insurance is introduced? We use restricted-use, representative firm-job-level data from the National Compensation Survey for 2009-2023 and estimate staggered difference-in-differences models that exploit the start of PFML benefits in D.C., Washington, Massachusetts, and Connecticut between 2020 and...
+In many markets, consumers rely on an agent or some other intermediary to aid in decision making. The influence of such agents on consumer decisions, and the firm's influence on the behaviors of its agents, have important implications for the efficiency of these markets. In this paper, we study the welfare effects of decision assistance and firm steering in health insurance using the population of enrollments from the California Affordable Care Act (ACA) exchange from 2014 to 2019. We find that private agents improve plan choices and keep households insured, and that the welfare cost of any co...
 
 ---
 
-### [Human Capital Circulation among Israelis: Evidence from LinkedIn](https://www.nber.org/papers/w36116#fromrss)
-*Itai Ater, Paul Gompers, Zak Hirsch, Jonah Weiniger* — **NBER WP**, 2026-12-20 — _Health, Education & Welfare, Labor & Demographic Economics_
+### [Differential Impacts of Medicare, Medicaid, and Private Health Insurance](https://www.nber.org/papers/w36150#fromrss)
+*Marcus Dillender* — **NBER WP**, 2026-12-21 — _Health, Education & Welfare_
 
-As skilled emigration from Israel rises, we examine how Israelis’ attachments to Israel changed from 2015 to 2024. Using LinkedIn employment and education histories for about 1.16 million Israeli-classified profiles, we track new work and study starts in Israel and abroad. Among Israelis active abroad, the annual share beginning new work or study in Israel fell from 5.2% in 2022 to 2.5% in 2024, even as this population grew. The same decline is also evident among high-tech workers, STEM graduates, and IDF Unit 8200 alumni. New starts abroad fell less sharply, increasing the net outflow of acti...
-
----
-
-### [Beyond Beliefs: Experimental Evidence on Follow-Through Frictions at School Transitions](https://www.nber.org/papers/w36121#fromrss)
-*Carla Coccia, Eric V. Edmonds, Martina Jakob, Mauricio Romero* — **NBER WP**, 2026-12-20 — _Health, Education & Welfare_
-
-Why do households underinvest in education despite high returns? We study barriers to acting on schooling plans in a randomized trial across 231 schools in rural Guatemala. We contrast an information-only intervention with a mentoring intervention that combines the same information with individualized counseling and socioemotional training. In the control group, 65 percent of students planned to enter lower secondary school, and 34 percent of planners did not enroll. Information had no detectable effect. Mentoring increased enrollment by 7.6 percentage points relative to information. The estim...
+Health insurance can affect both how much care patients receive and what that care costs, but causal evidence comparing major coverage sources is limited. Using linked administrative health care data from Colorado, this paper estimates the effects of Medicare relative to private insurance and Medicaid during medical emergencies. The results indicate that Medicare increases relative value units of care by 9.5% relative to private insurance and 12.3% relative to Medicaid. Yet relative to private insurance, Medicare reduces total health care costs by 46%, implying that Medicare’s lower prices mor...
 
 ---
 
-## Industrial Organization
+### [Walking Out: The Lasting Consequences of Student-Led School Shutdowns](https://www.nber.org/papers/w36155#fromrss)
+*Catalina Morales Lema, Cristina Riquelme, Sergio S. Urzúa* — **NBER WP**, 2026-12-21 — _Health, Education & Welfare, method:DiD_
 
-### [Rare Earth Supply Chains: Predatory Pricing for Strategic Dominance](https://www.nber.org/papers/w36117#fromrss)
-*Jaedo Choi, Nitya Pandalai-Nayar, Hiroshi Toma* — **NBER WP**, 2026-12-20 — _Industrial Organization, International Economics_
-
-Rare earth elements are critical inputs for high-technology industries, yet their global supply chain, particularly in the refining stage, is dominated by China. We develop a quantitative multi-country general equilibrium model with three vertically linked sectors (mining, refining, and advanced manufacturing). In this model, an incumbent refining firm deters entry through strategic overproduction, which endogenously determines the market structure of the refining sector. Using confidential US microdata and an instrument based on China's 2011 export restriction, we estimate the demand elastici...
+Student-led school shutdowns recur around the world, from Chile in 2011 to France in 2026, when high school students blockaded hundreds of schools. Yet the evidence on the impact of lost schooling comes from disruptions imposed on students, such as teacher strikes or weather closures. We study the 2011 Chilean student movement, when high school students occupied their schools and stopped classes for months. Participation varied across schools within the same municipality, so the disruption fell on some and not on others. Using administrative data from 2006 to 2016 and a difference-in-differenc...
 
 ---
 
-### [Geographic Funding Risk and Market Power in Deposit Markets](https://www.nber.org/papers/w36126#fromrss)
-*Juan Martin Morelli, Matias Moretti, Venky Venkateswaran* — **NBER WP**, 2026-12-20 — _Industrial Organization_
+## Macroeconomics
 
-We develop a spatial model to study how banks’ geographic footprints shape deposit pricing. In the model, deposit spreads reflect both markups and risk premia from undiversified geographic funding risk. We discipline the model with rich micro data and find sizable risk premia, especially in small counties, where banks are less diversified. Evidence from past mergers shows that the estimated responses of spreads to risk premia and markups line up well with the model’s predictions. Changes in banks’ geographic footprints since the 1990s have reduced risk premia, mostly in small counties, while m...
+### [A Theory of Complexity Aversion](https://www.nber.org/papers/w36160#fromrss)
+*Xavier Gabaix* — **NBER WP**, 2026-12-21 — _Macroeconomics, Microeconomics, method:Theory_
 
----
-
-## Labor & Demographic Economics
-
-### [The What and How of Measuring Digital Platform Work](https://www.nber.org/papers/w36120#fromrss)
-*Anne Polivka* — **NBER WP**, 2026-12-20 — _Labor & Demographic Economics_
-
-The rapid expansion of digital technologies and online platforms has transformed labor markets, creating new forms of digitally mediated work commonly described as digital platform employment (DPE). Despite growing scholarly, policy, and public interest in platform work, there remains no widely accepted definition of what constitutes a digital platform worker. As a result, estimates of the size and characteristics of the platform workforce vary substantially across studies, institutions, and countries, limiting comparability and complicating efforts to assess its economic significance and info...
+This paper proposes a tractable model of “complexity aversion.” The key ingredient is first-order complexity aversion: when people know they are making a mistake because the situation is complex, they experience dread—a utility loss proportional to the expected size of the error in their action. This adds a new complexity-aversion term to the traditional utility function, governed by a single parameter that appears to be portable across contexts. This simple enrichment has a range of implications, which I illustrate: (i) Whereas the traditional model predicts that contracts should be indexed t...
 
 ---
 
-### [Aggregating the Effect of Bank Credit Supply Shocks on Firms](https://www.nber.org/papers/w36122#fromrss)
-*Juan Herreño* — **NBER WP**, 2026-12-20 — _Labor & Demographic Economics_
+### [Dissecting Treasury Market Resilience](https://www.nber.org/papers/w36161#fromrss)
+*Kristy A. E. Jansen, Wenhao Li, Lukas Schmid* — **NBER WP**, 2026-12-21 — _Macroeconomics_
 
-A body of compelling evidence shows that reductions in bank credit supply to corporate customers lead to declines in employment and credit at affected firms. I characterize the aggregate implications of these cross-sectional effects. I aggregate these effects using a model that connects firm-level, regional, and aggregate responses. The model explicitly incorporates the key general equilibrium effects that cross-sectional regressions difference out. Cross-sectional employment and credit elasticities are informative but insufficient to identify aggregate effects of credit supply shocks. Regiona...
+How resilient is the U.S. Treasury market to foreign selling, inflation, and quantitative tightening? We answer this question by embedding an empirically estimated sector-level Treasury demand system in a forward-looking equilibrium model with risk-averse arbitrageurs who price expected future demand. Equal-sized foreign dollar retrenchments from different countries generate heterogeneous yield responses because countries differ in their maturity composition, yield elasticities, and macroeconomic sensitivity. Inflation affects long-term yields through opposing portfolio reallocations: falling ...
+
+---
+
+### [Optimal (Un)Conventional Monetary Policy](https://www.nber.org/papers/w36165#fromrss)
+*Andrey Alexandrov, Markus K. Brunnermeier* — **NBER WP**, 2026-12-21 — _Macroeconomics_
+
+We study analytically the optimal joint interest rate and central bank balance sheet policies in a macro model with financial sector, sticky prices, aggregate and idiosyncratic risk. The optimal policy mix ensures (i) efficient paths of aggregate output and consumption, and (ii) efficient distributions of consumption and risk across agents. Interest rate policy alone can achieve aggregate efficiency. However, prior balance sheet expansions require more aggressive interest rate movements going forward. Addressing both aggregate and distributional efficiency requires dynamic balance sheet manage...
 
 ---
 
@@ -134,13 +148,6 @@ Journal of Political Economy, Ahead of Print.
 
 ---
 
-### [Majority Voting with Multidimensional Single-Crossing Preferences](https://www.nber.org/papers/w36130#fromrss)
-*Joshua S. Gans* — **NBER WP**, 2026-12-20 — _Political Economy_
-
-With one characteristic, single-crossing preferences make the median voter decisive. With several, majorities can cycle even with single-crossing in each. A supermajority protects a type’s ideal policy exactly when the voters weakly below that type in every characteristic, and those weakly above, can each block a challenge. In two dimensions, a supermajority guarantees a stable policy exactly when it protects some type, not necessarily the median. Under independence, the supermajority that guarantees stability on every finite menu also guarantees a stable policy that rises with the electorate....
-
----
-
 ## Unclassified
 
 ### [Demand in the Option Market and the Pricing Kernel](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70101?af=R)
@@ -168,69 +175,58 @@ The Journal of Finance, EarlyView.
 
 ---
 
+### [The Age of Unrealized Uncertainty](https://www.nber.org/papers/w36151#fromrss)
+*Francesco Bianchi, Sydney C. Ludvigson, Sai Ma, Zhi Quan (Bill) Shu* — **NBER WP**, 2026-12-21 — _Unclassified_
+
+Statistical uncertainty measures, estimated from the volatility of realized forecast errors, are silent on how decision-makers perceive uncertainty. News-based measures, by contrast, are by construction measures of human perception. We document that, since the global financial crisis, news-based measures have increasingly diverged from statistical ones. Specifically, they have remained elevated when realized uncertainty is low, trended upward, and grown more right-skewed. We call this divergence “unrealized uncertainty.” To study this phenomenon, we specify and estimate a model of beliefs and ...
+
+---
+
+### [The Interpersonal Transmission of Bias in Expert Judgement: Theory and Evidence](https://www.nber.org/papers/w36152#fromrss)
+*Filipe R. Campante, Davin Chor* — **NBER WP**, 2026-12-21 — _Unclassified_
+
+We examine how bias can spread in settings where panels exercise expert judgment, even when institutions and rules are designed to limit its impact. Motivated by the empirical context of international ski jumping, we study a model where judges balance in-group (national) favoritism against a cost of misalignment with their co-panelists. We show that:(i) conformity incentives induce transmission of bias from in- to out-group panelists; (ii) interpersonal transmission makes bias harder for the econometrician to detect, by dispersing it across judges; and (iii) this weakens policies meant to curb...
+
+---
+
+### [Tax Time: The Price Effects of Synchronized Transfers](https://www.nber.org/papers/w36154#fromrss)
+*Erich Muehlegger, David S. Rapson* — **NBER WP**, 2026-12-21 — _Unclassified_
+
+Government transfers may increase equilibrium prices when recipients spend them simultaneously in markets with costly supply adjustment. Using 6.2 million wholesale used-vehicle transactions, we estimate a February–April price premium of 4%, reaching 6–8% for older vehicles. Exploiting exogenous variation in refund timing introduced by the PATH Act, we show that price increases shift with refund disbursement. EITC-eligible and Black households are disproportionately exposed. Assuming full retail pass-through, we estimate annual additional expenditures associated with the seasonal premium of ap...
+
+---
+
+### [An Automated Pipeline for Building Family Trees from Scanned Chinese Genealogies](https://www.nber.org/papers/w36156#fromrss)
+*Yue Yu, Carol H. Shiue, Wolfgang Keller* — **NBER WP**, 2026-12-21 — _Unclassified_
+
+Chinese genealogies are among the longest continuous records of families available for any historical population. Although tens of thousands of these books survive, many covering fifteen or twenty generations, only a small fraction have been used in quantitative research. The challenge is not simply one of transcription. Genealogies typically express kinship relationships between individuals spatially in page layouts, and biographical entries of close relatives may extend across pages, sometimes in different sections of the volume, requiring individuals to be identified from references scatter...
+
+---
+
+### [An Experimental Evaluation of Messaging Interventions to Improve Student Attendance and Achievement in a National Charter School Network](https://www.nber.org/papers/w36159#fromrss)
+*Catherine Asher, Brian Jacob, Chihiro Tanigawa* — **NBER WP**, 2026-12-21 — _Unclassified_
+
+This study presents findings from an evaluation of a text messaging intervention to improve student attendance implemented in 92 schools across 9 states. In partnership with a large charter school network, we randomly assigned more than 56,000 children from more than 38,000 families across grades K-12 to either receive a series of automated text messages about their children’s cumulative attendance and absences or to receive business-as-usual communications. In contrast with other recent research, we find no consistent evidence that the intervention improved confirmatory outcomes of attendance...
+
+---
+
+### [Artificial Intelligence and the Brave New World in Finance](https://www.nber.org/papers/w36164#fromrss)
+*Markus K. Brunnermeier* — **NBER WP**, 2026-12-21 — _Unclassified_
+
+Economics assumes that even when people know different things, they have a common understanding and hence can describe the world to one another in a shared language. Trust in the understanding of experts, extended by institutions, gives each person access to a broader societal understanding. Society hence understands more than any of its members. The introduction of agentic AI is qualitatively different from previous innovations. It disrupts the trust arrangement, undermines societal understanding and leads to asymmetric understanding: AI agents can learn how humans think and respond, while hu...
+
+---
+
+### [Where the Young Learn: AI and the Pipeline of Experts](https://www.nber.org/papers/w36166#fromrss)
+*Fernando E. Alvarez, Francisco J. Buera, Nicholas Trachter* — **NBER WP**, 2026-12-21 — _Unclassified_
+
+A common concern is that artificial intelligence displaces the junior work through which young workers become experts. We show that, in a model of vintage human capital in which experience is specific to a technology and acquired only by doing junior work, and in which AI changes where the young learn rather than how much, cheaper AI does not erode the value of experience: it raises it. The reason is that AI is a technology of mature vintages. Old technologies pay the highest junior wages, because the skills acquired in them are worth less, so they use AI most intensively. Cheaper AI therefore...
+
+---
+
 ### [The Center of the World Economy: Past, Present, and Future](https://www.nber.org/papers/w36105#fromrss)
 *Jeffrey D. Sachs* — **NBER WP**, 2026-12-20 — _Unclassified_
 
 Where is the center of the world economy, and how has it moved? This paper computes the geographic centers of world output, population and land on the sphere, distinguishing the center of mass, the Fréchet mean and the geodesic median, and adds a transport-cost center, the Weber point on a land–sea network with ports, chokepoints and Arctic ice. In 2026, on gridded purchasing-power-parity output, the geodesic median lies on the Russia–Kazakhstan border between Troitsk and Kostanay (about 54°N, 63°E). It is a broad plateau rather than a point, and the Fréchet mean departs from it only as an art...
-
----
-
-### [The [Christmas]times They Are A-Changin’](https://www.nber.org/papers/w36112#fromrss)
-*Michał Myck, Daniel S. Hamermesh* — **NBER WP**, 2026-12-20 — _Unclassified_
-
-We examine time use around Christmas using data from Poland (2003, 2023) and the U.S. (2003-07, 2021-25), the only countries whose data make this research possible. In both professedly religious countries little time was spent recently in religious activities during Christmas Week, 16 minutes/day in Poland, 8 in the U.S. This has not changed relative to a comparison week in the U.S., and it is low even on Christmas Day. Poland shows a sharp drop in religious activities, including at Christmastime. The biggest change in both countries is in TV-watching, which decreased in Poland, increased in t...
-
----
-
-### [How Do Venture Capitalists Make Decisions? Ten Years Later](https://www.nber.org/papers/w36114#fromrss)
-*Paul Gompers, Will Gornall, Steven N. Kaplan, Ilya A. Strebulaev* — **NBER WP**, 2026-12-20 — _Unclassified_
-
-We survey 1,234 institutional venture capitalists (VCs) at 1,076 firms in 2026 and compare their answers to those of the 885 institutional VCs at 681 firms we surveyed in 2016. Using the framework in Kaplan and Strömberg (2001), we examine how VCs’ practices in pre-investment screening, structuring investments, and post-investment monitoring and advising have changed. Of the 61 comparable outcomes examined across the two surveys, 30 changed significantly, with some VC practices changing substantially since 2016. VCs close deals faster, perform less due diligence, target smaller ownership stake...
-
----
-
-### [Coworkers and Careers: Workplace Skill Composition and the Upward Mobility of Non-College Workers](https://www.nber.org/papers/w36118#fromrss)
-*Francis M. Dillon, Edward L. Glaeser, William R. Kerr* — **NBER WP**, 2026-12-20 — _Unclassified_
-
-Does workplace skill composition shape the careers of non-college workers? Using LEHD data, we show that greater exposure to college-educated coworkers predicts substantially higher long-run earnings, even within firms. Event studies around large worker movements show that earnings differences emerge gradually following changes in coworker composition. These gains also appear to persist when workers subsequently change employers. Linking workers to occupations observed in the Census and ACS, we further find that workplace task exposure predicts the task content of later occupations. Together, ...
-
----
-
-### [In Heels and Backwards: The Economic Cost of Women Doing More for Less](https://www.nber.org/papers/w36123#fromrss)
-*David Autor, Simen Markussen, Martin Nybom, Pascual Restrepo et al.* — **NBER WP**, 2026-12-20 — _Unclassified_
-
-Canonical models of gender misallocation predict women will be positively selected in occupations where barriers are high but negatively selected where barriers are low. Instead, Norwegian and Swedish data on cognitive ability, measured from male relatives' military conscription tests, show that women in 1970 were cognitively overqualified across most jobs, exceeding men in the same occupations by $0.21σ in Norway and $0.18σ in Sweden, a gap that had vanished by 2020. We argue this overqualification reflects gender barriers that were highest in the most cognitively demanding occupations, creat...
-
----
-
-### [Gender Views: A Mission Impossible for Women and a Restricted Path for Men](https://www.nber.org/papers/w36124#fromrss)
-*Joshua T. Dean, Christine L. Exley, David Klinowski, Muriel Niederle et al.* — **NBER WP**, 2026-12-20 — _Unclassified_
-
-We introduce a framework for measuring beliefs about how society views women and men who engage in several career-advancing behaviors, such as being confident, competitive, or a leader, negotiating, and self-promoting. For each behavior, we elicit whether people expect a woman and a man to be praised and to be criticized. Women face two mission impossible results: compared with men, fewer people expect them to be praised (66 versus 91 percent) and more expect them to be criticized (61 versus 21 percent). To measure societal incentives, we also elicit beliefs about the counterfactual: women and...
-
----
-
-### [Cross-asset Risk Allocation of Dealer Banks](https://www.nber.org/papers/w36125#fromrss)
-*Falk Bräuning, Wenxin Du, Hillary Stein* — **NBER WP**, 2026-12-20 — _Unclassified_
-
-We study the interrelation between trading desk risk limits and asset market dynam- ics across multiple asset classes. We first show that desk limits respond endogenously to risk-adjusted intermediation income. We then document significant spillovers between the limits of different asset classes, using a causal identification scheme that hinges on exogenous desk closures and associated loss in intermediation capacity. In response to idiosyncratic desk closures, remaining desks in a given asset market experience higher trading margins, and banks increase trading limits in these assets, but the ...
-
----
-
-## method:Field Experiment
-
-### [Early Childhood Programs Change Test Scores but Do They Change Brain Activity?](https://www.nber.org/papers/w36113#fromrss)
-*Karen J. Ye, Anya Samek, Keith Yoder, Jean Decety et al.* — **NBER WP**, 2026-12-20 — _method:Field Experiment_
-
-Early childhood programs impact test scores, but do they also affect brain activity, and how do these neural changes impact future skills? To study these questions, we use a field experiment that randomized children to preschool or to a control group for one year. Following the intervention, we simultaneously collected data on children’s neural activity during academic and executive functioning tasks using electroencephalography (EEG). Compared to children in the control group, children assigned to preschool had greater brain activity related to executive functioning. Further, this activity wa...
-
----
-
-## method:Natural Experiment
-
-### [Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement](https://www.nber.org/papers/w36129#fromrss)
-*Ryan E. Kessler, Dmitry Taubinsky* — **NBER WP**, 2026-12-20 — _method:Natural Experiment_
-
-Evaluating product changes using A/B tests, conjoint analyses, and quasi-experiments is time consuming, expensive, and often still leaves a meaningful margin for error. We develop a statistical framework for using auxiliary forecasts, such as those produced by agentic AI, to augment these empirical analyses. We characterize the optimal use of the forecasts, both in isolation and in combination with empirical estimates. To compare the value of different forecasting methodologies, we introduce forecast information as the fraction of the variation in the forecasts attributable to the underlying t...
 
 ---
