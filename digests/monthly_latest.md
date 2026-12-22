@@ -113,6 +113,13 @@ We study analytically the optimal joint interest rate and central bank balance s
 
 ## Political Economy
 
+### [The Macroeconomic Dynamics of Labor Market Policies](https://www.journals.uchicago.edu/doi/abs/10.1086/743915?af=R)
+*Erik HurstPatrick J. KehoeElena PastorinoThomas WinberryUniversity of ChicagoStanford University and Federal Reserve Bank of MinneapolisStanford University and Hoover InstitutionUniversity of Pennsylvania* — **Journal of Political Economy**, 2026-12-21 — _Political Economy_
+
+Journal of Political Economy, Ahead of Print.
+
+---
+
 ### [Front Matter](https://www.journals.uchicago.edu/doi/abs/10.1086/745350?af=R)
 ** — **Journal of Political Economy**, 2026-12-15 — _Political Economy_
 
@@ -149,6 +156,13 @@ Journal of Political Economy, Ahead of Print.
 ---
 
 ## Unclassified
+
+### [Bad News Bankers: Evidence from Pre‐1914 Sovereign Debt Markets on Monitor Reputation and Contagion](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70111?af=R)
+*SASHA INDARTE* — **Journal of Finance**, 2026-12-22 — _Unclassified_
+
+The Journal of Finance, EarlyView.
+
+---
 
 ### [Demand in the Option Market and the Pricing Kernel](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70101?af=R)
 *CAIO ALMEIDA, 
@@ -214,19 +228,5 @@ This study presents findings from an evaluation of a text messaging intervention
 *Markus K. Brunnermeier* — **NBER WP**, 2026-12-22 — _Unclassified_
 
 Economics assumes that even when people know different things, they have a common understanding and hence can describe the world to one another in a shared language. Trust in the understanding of experts, extended by institutions, gives each person access to a broader societal understanding. Society hence understands more than any of its members. The introduction of agentic AI is qualitatively different from previous innovations. It disrupts the trust arrangement, undermines societal understanding and leads to asymmetric understanding: AI agents can learn how humans think and respond, while hu...
-
----
-
-### [Where the Young Learn: AI and the Pipeline of Experts](https://www.nber.org/papers/w36166#fromrss)
-*Fernando E. Alvarez, Francisco J. Buera, Nicholas Trachter* — **NBER WP**, 2026-12-22 — _Unclassified_
-
-A common concern is that artificial intelligence displaces the junior work through which young workers become experts. We show that, in a model of vintage human capital in which experience is specific to a technology and acquired only by doing junior work, and in which AI changes where the young learn rather than how much, cheaper AI does not erode the value of experience: it raises it. The reason is that AI is a technology of mature vintages. Old technologies pay the highest junior wages, because the skills acquired in them are worth less, so they use AI most intensively. Cheaper AI therefore...
-
----
-
-### [The Center of the World Economy: Past, Present, and Future](https://www.nber.org/papers/w36105#fromrss)
-*Jeffrey D. Sachs* — **NBER WP**, 2026-12-20 — _Unclassified_
-
-Where is the center of the world economy, and how has it moved? This paper computes the geographic centers of world output, population and land on the sphere, distinguishing the center of mass, the Fréchet mean and the geodesic median, and adds a transport-cost center, the Weber point on a land–sea network with ports, chokepoints and Arctic ice. In 2026, on gridded purchasing-power-parity output, the geodesic median lies on the Russia–Kazakhstan border between Troitsk and Kostanay (about 54°N, 63°E). It is a broad plateau rather than a point, and the Fréchet mean departs from it only as an art...
 
 ---
