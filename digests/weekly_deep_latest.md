@@ -1,4 +1,4 @@
-# Weekly Deep-Reading Queue — week of 2026-12-23
+# Weekly Deep-Reading Queue — week of 2026-12-24
 
 8 papers selected from the last 14 days. Read these carefully and decide which deserve a structured extraction.
 
@@ -56,20 +56,22 @@ Journal of Political Economy, Ahead of Print.
 
 ---
 
-## 7. Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship
+## 7. 0DTE Option Pricing
 
-### [Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship](https://www.nber.org/papers/w36158#fromrss)
-*Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen et al.* — **NBER WP**, 2026-12-23 — _Business Economics & Innovation_
+### [0DTE Option Pricing](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70112?af=R)
+*FEDERICO M. BANDI, 
+NICOLA FUSARI, 
+ROBERTO RENÒ* — **Journal of Finance**, 2026-12-24 — _Unclassified_
 
-We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth firms—vary sharply by parental background and childhood location. We investigate the sources of these differences by analyzing three key components of the pipeline to entrepreneurship: financial capital at startup, early-career labor market experience, and pre-labor-market childhood environment. We identify the causal effect of financial capital using v...
+The Journal of Finance, EarlyView.
 
 ---
 
-## 8. A Theory of Complexity Aversion
+## 8. Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship
 
-### [A Theory of Complexity Aversion](https://www.nber.org/papers/w36160#fromrss)
-*Xavier Gabaix* — **NBER WP**, 2026-12-23 — _Macroeconomics, Microeconomics, method:Theory_
+### [Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship](https://www.nber.org/papers/w36158#fromrss)
+*Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen et al.* — **NBER WP**, 2026-12-24 — _Business Economics & Innovation_
 
-This paper proposes a tractable model of “complexity aversion.” The key ingredient is first-order complexity aversion: when people know they are making a mistake because the situation is complex, they experience dread—a utility loss proportional to the expected size of the error in their action. This adds a new complexity-aversion term to the traditional utility function, governed by a single parameter that appears to be portable across contexts. This simple enrichment has a range of implications, which I illustrate: (i) Whereas the traditional model predicts that contracts should be indexed t...
+We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth firms—vary sharply by parental background and childhood location. We investigate the sources of these differences by analyzing three key components of the pipeline to entrepreneurship: financial capital at startup, early-career labor market experience, and pre-labor-market childhood environment. We identify the causal effect of financial capital using v...
 
 ---
