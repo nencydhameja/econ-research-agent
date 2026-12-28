@@ -1,105 +1,103 @@
-# Economics Research Digest — 2026-12-27
+# Economics Research Digest — 2026-12-28
 
-Window: last **30 days** · 30 papers across 7 fields · drawn from 2 sources.
-
-## Agricultural & Environmental Economics
-
-### [Who Benefits from U.S. Permitting Reform?](https://www.nber.org/papers/w36147#fromrss)
-*Kyle C. Meng, Ivan Rudik* — **NBER WP**, 2026-12-27 — _Agricultural & Environmental Economics_
-
-The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) aims to accelerate U.S. energy infrastructure through sweeping reforms to federal permitting. The breadth and complexity of these reforms make their net energy and climate con-sequences difficult to assess. This study estimates BAAJA’s impact across the energy supply chain as revealed by market expectations. Using prediction and stock market prices, we estimate the winners and losers of BAAJA among U.S. publicly listed firms. We find BAAJA increases the value of utilities, power generators, power equipment and construction firm...
-
----
+Window: last **30 days** · 30 papers across 6 fields · drawn from 2 sources.
 
 ## Business Economics & Innovation
 
-### [On the Sharing of New Knowledge through Academic Journals](https://www.nber.org/papers/w36148#fromrss)
-*Lorenzo Ductor, Marcel Fafchamps, Sanjeev Goyal, Fulin Guo* — **NBER WP**, 2026-12-27 — _Business Economics & Innovation_
+### [The Missing Covariance: Perceived Consumption Risk and Household Portfolio Choice](https://www.nber.org/papers/w36176#fromrss)
+*Olivier Coibion, Yuriy Gorodnichenko, Kiyea Jin, Michael Weber* — **NBER WP**, 2026-12-28 — _Business Economics & Innovation_
 
-New ideas come from combining existing ones, so growth depends on whether knowledge reaches those who can use it. We use citation networks for two million articles in six disciplines (economics, physics, mathematics, political science, sociology and psychology) over 1970–2022 to study the role of academic journals in knowledge diffusion. We establish five novel stylized facts about the role of general vs field journals in these disciplines. One, we show that general journals exhibit greater cross-fertilization: their articles are cited by a more diverse set of fields than comparable articles i...
-
----
-
-### [Conduct in U.S. Labor Markets](https://www.nber.org/papers/w36153#fromrss)
-*Michael Rubens, Bradley Setzler, Chen Yeh* — **NBER WP**, 2026-12-27 — _Business Economics & Innovation, Labor & Demographic Economics_
-
-A consensus has emerged that many labor markets are not perfectly competitive. What assumption replaces perfect competition? We develop a scalable framework for testing which labor market conduct best fits the data. Our approach distinguishes among perfect competition, monopsonistic competition, oligopsonistic competition, full collusion, and partial collusion, which combines oligopsonistic and collusive elements. It is scalable in that it can be applied market by market in administrative data using only five commonly-available variables: employment, wages, revenues, a market identifier, and a...
+In standard portfolio-choice models, the perceived covariance between asset returns and consumption growth is key to investment decisions, but this perceived covariance is typically unobservable. We elicit it directly from 10,485 U.S. respondents, who report a joint probability distribution over future deposit rates and their own spending growth, together with how they would allocate funds across assets. Households’ perceived covariance is almost unrelated to demographics, macroeconomic expectations, and other observables. Pooled across all households, deposit choices are at odds with the theo...
 
 ---
 
-### [Numerators and Denominators: The Return to Work and the Labor Supply Elasticities of Unmarried Mothers](https://www.nber.org/papers/w36157#fromrss)
-*Jacob Bastian* — **NBER WP**, 2026-12-27 — _Business Economics & Innovation, Health, Education & Welfare, Labor & Demographic Economics, Public Economics, method:Natural Experiment_
+### [Financial Liberalizations, Booms, and Crashes](https://www.nber.org/papers/w36187#fromrss)
+*Maximilian Grimm, Moritz Schularick, Emil Verner* — **NBER WP**, 2026-12-28 — _Business Economics & Innovation, Financial Economics, Law & Economics, Political Economy_
 
-Labor supply elasticities for unmarried mothers drive the predicted employment and poverty effects of tax and transfer reforms, but the values drawn from five decades of Earned Income Tax Credit (EITC) expansions range from about 0.25 to above 1. Much of this range reflects how the change in work incentives is measured. For the 1975, 1986, 1993–1996, and 2009 expansions, I construct the change in the return to work from all federal tax changes and from the cash welfare and Food Stamps that nonworkers reported receiving, and I find that the EITC accounts for less than half of it in every expans...
-
----
-
-### [Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship](https://www.nber.org/papers/w36158#fromrss)
-*Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen et al.* — **NBER WP**, 2026-12-27 — _Business Economics & Innovation_
-
-We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth firms—vary sharply by parental background and childhood location. We investigate the sources of these differences by analyzing three key components of the pipeline to entrepreneurship: financial capital at startup, early-career labor market experience, and pre-labor-market childhood environment. We identify the causal effect of financial capital using v...
+Financial liberalization can stimulate growth but also fuel credit booms that end in crisis. We construct a new database of banking regulation policies for 18 advanced economies since World War II and isolate liberalizations that directly relax credit-supply constraints. Credit-supply liberalizations expand private credit and real activity. These credit expansions are concentrated in non-tradable sectors and not accompanied by higher interest rates, consistent with an outward shift in credit supply. The real gains are temporary, and medium-term crisis risk rises. These boom-bust dynamics are c...
 
 ---
 
-### [Regulatory Capability and FinTech Innovation](https://www.nber.org/papers/w36162#fromrss)
-*Murillo Campello, Lin William Cong, Diemo Dietrich* — **NBER WP**, 2026-12-27 — _Business Economics & Innovation_
+### [Fertility and Growth: Past, Present, and Future](https://www.nber.org/papers/w36189#fromrss)
+*Minki Kim, Michèle Tertilt, Tom Vogl* — **NBER WP**, 2026-12-28 — _Business Economics & Innovation, Labor & Demographic Economics_
 
-We show how regulatory expertise and funding shape innovation arising from disruptive technologies. Firms choose whether to invest in innovation, while regulators allocate resources into learning about new technologies. Regulators’ expertise and funding can reinforce each other in producing information yet offset each other’s effects on approval rates and innovation effort. When scrutiny is rationed, identical firms may follow different paths, yielding equilibria with and without innovation. A shared regulatory budget links independent projects, with a firm that moves first receiving more scru...
-
----
-
-## General Economics & Methodology
-
-### [Measuring Hidden Inter-dependence: A Conceptual Framework and an Application to US-China Linkages](https://www.nber.org/papers/w36163#fromrss)
-*Kun Cai, Zhi Wang, Shang-Jin Wei, Kunfu Zhu* — **NBER WP**, 2026-12-27 — _General Economics & Methodology, International Economics_
-
-A decline in direct bilateral trade need not imply a comparable reduction in supply-chain dependence. This paper develops a conceptual framework and an accounting methodology for measuring directional bilateral dependence in global supply chains. The framework defines dependence at three positions in the production network, namely upstream production, downstream markets and final absorption, and decomposes each into four additive components that are trade-related or ownership-linked and direct or third-country-mediated, with a common denominator and mediator-specific contributions that sum exa...
+Why did economists once see high birth rates as an obstacle to development and now worry that low birth rates threaten prosperity? The reversal tracks three themes that research on fertility and economic growth has emphasized over time. Early work focused on the demographic transition, in which fewer children mean more human capital and higher income per person. Attention then turned to women, as scholars and policymakers stressed their role in development and fertility decline. Most recently, the view that people produce ideas has turned population decline into a threat to growth, suggesting ...
 
 ---
 
 ## Health, Education & Welfare
 
-### [Decision Assistance and Steering in Health Insurance](https://www.nber.org/papers/w36149#fromrss)
-*Ian McCarthy, Evan Saltzman* — **NBER WP**, 2026-12-27 — _Health, Education & Welfare, method:Structural_
+### [Intergenerational Correlation in Mortality: The Role of Chronic Conditions](https://www.nber.org/papers/w36174#fromrss)
+*Dan Zeltzer, Liran Einav, Joseph Rashba, Nicholas Scott-Hearn et al.* — **NBER WP**, 2026-12-28 — _Health, Education & Welfare_
 
-In many markets, consumers rely on an agent or some other intermediary to aid in decision making. The influence of such agents on consumer decisions, and the firm's influence on the behaviors of its agents, have important implications for the efficiency of these markets. In this paper, we study the welfare effects of decision assistance and firm steering in health insurance using the population of enrollments from the California Affordable Care Act (ACA) exchange from 2014 to 2019. We find that private agents improve plan choices and keep households insured, and that the welfare cost of any co...
-
----
-
-### [Differential Impacts of Medicare, Medicaid, and Private Health Insurance](https://www.nber.org/papers/w36150#fromrss)
-*Marcus Dillender* — **NBER WP**, 2026-12-27 — _Health, Education & Welfare_
-
-Health insurance can affect both how much care patients receive and what that care costs, but causal evidence comparing major coverage sources is limited. Using linked administrative health care data from Colorado, this paper estimates the effects of Medicare relative to private insurance and Medicaid during medical emergencies. The results indicate that Medicare increases relative value units of care by 9.5% relative to private insurance and 12.3% relative to Medicaid. Yet relative to private insurance, Medicare reduces total health care costs by 46%, implying that Medicare’s lower prices mor...
+We study how the intergenerational transmission of chronic conditions contributes to the correlation in mortality between parents and children. Using comprehensive administrative claims data linked across generations from Israel’s largest healthcare system, we first estimate the elevation in morbidity hazard associated with family history of different chronic conditions, and the subsequent elevation in mortality hazard following the onset of each condition. We then embed these estimates into a model in order to quantify the life-expectancy reduction associated with family history of different ...
 
 ---
 
-### [Walking Out: The Lasting Consequences of Student-Led School Shutdowns](https://www.nber.org/papers/w36155#fromrss)
-*Catalina Morales Lema, Cristina Riquelme, Sergio S. Urzúa* — **NBER WP**, 2026-12-27 — _Health, Education & Welfare, method:DiD_
+### [Double Duty: A Subsidy Design for Quality Promotion and Price Discipline](https://www.nber.org/papers/w36179#fromrss)
+*Colleen Carey, Ying Fan, Yiyi Zhou* — **NBER WP**, 2026-12-28 — _Health, Education & Welfare, method:Structural_
 
-Student-led school shutdowns recur around the world, from Chile in 2011 to France in 2026, when high school students blockaded hundreds of schools. Yet the evidence on the impact of lost schooling comes from disruptions imposed on students, such as teacher strikes or weather closures. We study the 2011 Chilean student movement, when high school students occupied their schools and stopped classes for months. Participation varied across schools within the same municipality, so the disruption fell on some and not on others. Using administrative data from 2006 to 2016 and a difference-in-differenc...
-
----
-
-## Macroeconomics
-
-### [A Theory of Complexity Aversion](https://www.nber.org/papers/w36160#fromrss)
-*Xavier Gabaix* — **NBER WP**, 2026-12-27 — _Macroeconomics, Microeconomics, method:Theory_
-
-This paper proposes a tractable model of “complexity aversion.” The key ingredient is first-order complexity aversion: when people know they are making a mistake because the situation is complex, they experience dread—a utility loss proportional to the expected size of the error in their action. This adds a new complexity-aversion term to the traditional utility function, governed by a single parameter that appears to be portable across contexts. This simple enrichment has a range of implications, which I illustrate: (i) Whereas the traditional model predicts that contracts should be indexed t...
+This paper studies how the design of quality-linked subsidies shapes firm incentives in both quality choices and pricing decisions. We examine a major reform in Medicare Advantage that links subsidies to quality through two distinct policy parameters. We develop and estimate a structural model of demand and supply to evaluate the reform, decompose its effects, and compare alternative quality-linked subsidy designs. More generally, we show that a subsidy design that links product quality to both the subsidy level and the consumer sensitivity to firm prices can simultaneously raise quality and d...
 
 ---
 
-### [Dissecting Treasury Market Resilience](https://www.nber.org/papers/w36161#fromrss)
-*Kristy A. E. Jansen, Wenhao Li, Lukas Schmid* — **NBER WP**, 2026-12-27 — _Macroeconomics_
+### [The Economics of Adolescence - A Changing Critical Period](https://www.nber.org/papers/w36181#fromrss)
+*Adriana Lleras-Muney, Tauhidur Rahman, Carson Zhang* — **NBER WP**, 2026-12-28 — _Health, Education & Welfare_
 
-How resilient is the U.S. Treasury market to foreign selling, inflation, and quantitative tightening? We answer this question by embedding an empirically estimated sector-level Treasury demand system in a forward-looking equilibrium model with risk-averse arbitrageurs who price expected future demand. Equal-sized foreign dollar retrenchments from different countries generate heterogeneous yield responses because countries differ in their maturity composition, yield elasticities, and macroeconomic sensitivity. Inflation affects long-term yields through opposing portfolio reallocations: falling ...
+Adolescence is a period of rapid biological, cognitive, and social changes, with important implications for human capital formation, intergenerational inequality, and public policy. We discuss our current understanding of the changes during this critical period, and provide some novel evidence on its evolution. Around the world, the onset of puberty is occurring at earlier ages, a trend strongly correlated with GDP. At the same time, entry into adulthood is occurring later. As a result, the duration from puberty to economic independence has increased by several years. Within countries, the ons...
 
 ---
 
-### [Optimal (Un)Conventional Monetary Policy](https://www.nber.org/papers/w36165#fromrss)
-*Andrey Alexandrov, Markus K. Brunnermeier* — **NBER WP**, 2026-12-27 — _Macroeconomics_
+### [AI for Scientific Discovery: How Researchers Use Claude](https://www.nber.org/papers/w36184#fromrss)
+*Johannes Hermle, Benjamin Jones, Lukas Althoff, Ryan Heller et al.* — **NBER WP**, 2026-12-28 — _Health, Education & Welfare_
 
-We study analytically the optimal joint interest rate and central bank balance sheet policies in a macro model with financial sector, sticky prices, aggregate and idiosyncratic risk. The optimal policy mix ensures (i) efficient paths of aggregate output and consumption, and (ii) efficient distributions of consumption and risk across agents. Interest rate policy alone can achieve aggregate efficiency. However, prior balance sheet expansions require more aggressive interest rate movements going forward. Addressing both aggregate and distributional efficiency requires dynamic balance sheet manage...
+Artificial intelligence is reshaping scientific discovery. This paper studies how scientists use AI, drawing on 207,000 research sessions on Claude and Claude Code analyzed with privacy-preserving methods and supplemented with a survey of 528 scientists. We document heterogeneity in Claude usage across research fields and tasks: relative to the number of researchers, Claude is used more in the formal sciences, such as computer science, mathematics, and statistics, and less in health and lab-based physical sciences. Across tasks, scientists use Claude more for data analysis and writing, while t...
+
+---
+
+### [Production Networks as Risk-Allocation Technologies: Static Neutrality and Dynamic Non-Neutrality](https://www.nber.org/papers/w36186#fromrss)
+*Andre Victor D. Luduvice, Eugenio I. Rojas, Felipe Saffie* — **NBER WP**, 2026-12-28 — _Health, Education & Welfare_
+
+Production networks determine who receives business income and bears its risk. We study how this allocation affects precautionary saving, capital, and wealth. We show analytically that greater dispersion in entrepreneurs’ exposure to sectoral shocks raises average saving even when aggregate income is identical in every state. We then develop a dynamic economy with incomplete markets in which input-output linkages determine profits and entrepreneurs save subject to borrowing constraints. With three identical sectors, concentrating intermediate purchases on a common supplier raises average indiv...
+
+---
+
+## International Economics
+
+### [In Search of Geoeconomic Payoffs](https://www.nber.org/papers/w36168#fromrss)
+*Andrei A. Levchenko, Nitya Pandalai-Nayar, Henry Young* — **NBER WP**, 2026-12-28 — _International Economics, Political Economy_
+
+We estimate and quantify the geoeconomic payoffs of foreign aid during the Cold War period (1962-1989). Using aid flows from 26 donor countries including newly digitized data for the Soviet Union and China, we find that higher bilateral aid significantly raises exports from the donor to the recipient, by 0.46 dollars per dollar of aid on impact, and by 1.37 dollars after five years. Aid also reduces recipient imports from the rival Cold War bloc and moves the recipient's UN voting closer to the donor. In a quantitative trade model calibrated to the Cold War period, we find that welfare gains t...
+
+---
+
+### [Strategic Vulnerability and Optimal Tariffs: Theory and Evidence on De-risking](https://www.nber.org/papers/w36182#fromrss)
+*Ahmad Lashkaripour, Ina Simonovska* — **NBER WP**, 2026-12-28 — _International Economics_
+
+We develop a theory of optimal tariffs based on strategic risk, defined as the risk that a foreign supplier restricts exports in response to the importer’s dependence on it. Our framework rationalizes tariffs as a policy instrument for reducing excessive dependence on a single, potentially adversarial foreign supplier. Private import-sourcing decisions fail to internalize that an adversarial country’s export policy responds to aggregate import dependence. This generates a strategic-dependence externality: individual firms’ sourcing decisions collectively determine aggregate import dependence a...
+
+---
+
+### [Multinational Production and Trade Policy](https://www.nber.org/papers/w36190#fromrss)
+*Agustin Gutierrez, Sebastian Heise, Nicolo Rizzotti, Felix Tintelnot* — **NBER WP**, 2026-12-28 — _International Economics, Public Economics_
+
+Multinational enterprises (MNEs) can respond to tariffs in ways standard optimal-tariff theory ignores. We find that after the 2018–2019 tariffs, MNEs cut imports from affected countries more than other firms and lowered their related-party prices more than arm’s-length prices, suggesting transfer pricing. We develop a quantitative model that incorporates MNEs and derive sufficient-statistic formulas for optimal unilateral tariffs. MNEs attenuate terms-of-trade effects through production relocation, generate profit-repatriation motives, break Lerner symmetry, and erode the tariff base through ...
+
+---
+
+### [Challenging Core Assumptions of International Trade Modeling: Income and Substitution Elasticities, Choke Prices and Incomes](https://www.nber.org/papers/w36191#fromrss)
+*James R. Markusen* — **NBER WP**, 2026-12-28 — _International Economics_
+
+General-equilibrium models along with their numerical simulations often make strong assumptions in order offer analytical solutions and straightforward computation. But off-the-shelf assumptions may be significantly counter-empirical. The ones attacked in this paper are (1) unitary income elasticities of demand. (2) Elasticities of substitution between sectors in upper nests of preferences that are one (Cobb-Douglas) or greater than one. (3) Preferences that tie together income and substitution elasticities. (4) Inability to endogenize zeros in the matrix of trade flows. I circumvent these res...
+
+---
+
+## Microeconomics
+
+### [Beyond Stars: A Bayesian Shapley Framework for Model Comparison with an Application to the Phillips Curve](https://www.nber.org/papers/w36183#fromrss)
+*David Rapach, Tao Zha* — **NBER WP**, 2026-12-28 — _Microeconomics_
+
+Within-model statistical significance marked by stars does not establish fit superiority across models. We develop a general Bayesian Shapley framework showing how models differ by evaluating utility at each posterior draw and decomposing it into a baseline and predictors' Shapley contributions. These draws quantify local uncertainty, and summing posterior mean components across observations recovers aggregate utility. Although leave-one-out comparisons of linear and kinked Phillips curves illustrate the framework, it applies across models and validation methods. In the application, a steeper ...
 
 ---
 
@@ -140,10 +138,10 @@ Journal of Political Economy, Ahead of Print.
 
 ---
 
-### [Strategic Wishful Thinking: Implications for Forecasts](https://www.journals.uchicago.edu/doi/abs/10.1086/743916?af=R)
-*Snehal BanerjeeJesse DavisNaveen GondhiUniversity of Michigan–Ann ArborUniversity of North Carolina at Chapel HillINSEAD* — **Journal of Political Economy**, 2026-12-11 — _Political Economy_
+### [Data-Center Backlash and Political Risk to the AI Build-Out](https://www.nber.org/papers/w36180#fromrss)
+*Junho Choi, Harrison Hong* — **NBER WP**, 2026-12-28 — _Political Economy_
 
-Journal of Political Economy, Ahead of Print.
+Community opposition to data centers poses political risk to the AI build-out. Where county boards decide land use, we compare members’ electoral prospects with other county officials’, in matched counties with and without 2024–2025 data-center proposals, across two election cycles using county-by-cycle fixed effects. Members of counties entertaining data centers were 24–38 percentage points less likely to seek re-election or lost primary votes in 2026. Consistent with these consequences, boards facing voters adopted moratoria that year eleven times as often as others. As moratorium counties h...
 
 ---
 
@@ -165,68 +163,65 @@ The Journal of Finance, EarlyView.
 
 ---
 
-### [The Age of Unrealized Uncertainty](https://www.nber.org/papers/w36151#fromrss)
-*Francesco Bianchi, Sydney C. Ludvigson, Sai Ma, Zhi Quan (Bill) Shu* — **NBER WP**, 2026-12-27 — _Unclassified_
+### [The Macroeconomic Effects of a Crypto Winter](https://www.nber.org/papers/w36167#fromrss)
+*Francesco Bianchi, Guillermo Ordoñez, David E. Rappoport* — **NBER WP**, 2026-12-28 — _Unclassified_
 
-Statistical uncertainty measures, estimated from the volatility of realized forecast errors, are silent on how decision-makers perceive uncertainty. News-based measures, by contrast, are by construction measures of human perception. We document that, since the global financial crisis, news-based measures have increasingly diverged from statistical ones. Specifically, they have remained elevated when realized uncertainty is low, trended upward, and grown more right-skewed. We call this divergence “unrealized uncertainty.” To study this phenomenon, we specify and estimate a model of beliefs and ...
-
----
-
-### [The Interpersonal Transmission of Bias in Expert Judgement: Theory and Evidence](https://www.nber.org/papers/w36152#fromrss)
-*Filipe R. Campante, Davin Chor* — **NBER WP**, 2026-12-27 — _Unclassified_
-
-We examine how bias can spread in settings where panels exercise expert judgment, even when institutions and rules are designed to limit its impact. Motivated by the empirical context of international ski jumping, we study a model where judges balance in-group (national) favoritism against a cost of misalignment with their co-panelists. We show that:(i) conformity incentives induce transmission of bias from in- to out-group panelists; (ii) interpersonal transmission makes bias harder for the econometrician to detect, by dispersing it across judges; and (iii) this weakens policies meant to curb...
+The cryptocurrency market reached $4.31 trillion in total market capitalization in October 2025, about 14 percent of US GDP, and by December 2026 Bitcoin had lost almost 70 percent of its peak value. We quantify the macroeconomic impact of a 70 percent decline in the price of Bitcoin and the accompanying crypto winter through three channels: direct wealth effects on household consumption and firms’ capital expenditures; financial spillovers that tighten credit supply and depress consumption and investment further; and a macroeconomic multiplier that amplifies the aggregate demand shortfall. Ou...
 
 ---
 
-### [Tax Time: The Price Effects of Synchronized Transfers](https://www.nber.org/papers/w36154#fromrss)
-*Erich Muehlegger, David S. Rapson* — **NBER WP**, 2026-12-27 — _Unclassified_
+### [The Limits of AI Trading](https://www.nber.org/papers/w36170#fromrss)
+*Winston Wei Dou, Itay Goldstein, Zigang Li, Liyan Yang* — **NBER WP**, 2026-12-28 — _Unclassified_
 
-Government transfers may increase equilibrium prices when recipients spend them simultaneously in markets with costly supply adjustment. Using 6.2 million wholesale used-vehicle transactions, we estimate a February–April price premium of 4%, reaching 6–8% for older vehicles. Exploiting exogenous variation in refund timing introduced by the PATH Act, we show that price increases shift with refund disbursement. EITC-eligible and Black households are disproportionately exposed. Assuming full retail pass-through, we estimate annual additional expenditures associated with the seasonal premium of ap...
-
----
-
-### [An Automated Pipeline for Building Family Trees from Scanned Chinese Genealogies](https://www.nber.org/papers/w36156#fromrss)
-*Yue Yu, Carol H. Shiue, Wolfgang Keller* — **NBER WP**, 2026-12-27 — _Unclassified_
-
-Chinese genealogies are among the longest continuous records of families available for any historical population. Although tens of thousands of these books survive, many covering fifteen or twenty generations, only a small fraction have been used in quantitative research. The challenge is not simply one of transcription. Genealogies typically express kinship relationships between individuals spatially in page layouts, and biographical entries of close relatives may extend across pages, sometimes in different sections of the volume, requiring individuals to be identified from references scatter...
+We study competitive financial markets in which AI traders learn from realized profits through Q-learning, while human traders use level-k reasoning to infer how prices form. We establish algorithmic herding among AI traders with different learning rates and exploration intensities. Although their realized trades may differ, the average demand schedule implied by their policies converges to the rational-expectations benchmark. Yet rational price inference does not guarantee superior profits. Without private signals, AI traders underperform even naive humans when supply volatility is high or hu...
 
 ---
 
-### [An Experimental Evaluation of Messaging Interventions to Improve Student Attendance and Achievement in a National Charter School Network](https://www.nber.org/papers/w36159#fromrss)
-*Catherine Asher, Brian Jacob, Chihiro Tanigawa* — **NBER WP**, 2026-12-27 — _Unclassified_
+### [When Does AI's Bitter Lesson Hold?](https://www.nber.org/papers/w36172#fromrss)
+*Joshua S. Gans* — **NBER WP**, 2026-12-28 — _Unclassified_
 
-This study presents findings from an evaluation of a text messaging intervention to improve student attendance implemented in 92 schools across 9 states. In partnership with a large charter school network, we randomly assigned more than 56,000 children from more than 38,000 families across grades K-12 to either receive a series of automated text messages about their children’s cumulative attendance and absences or to receive business-as-usual communications. In contrast with other recent research, we find no consistent evidence that the intervention improved confirmatory outcomes of attendance...
-
----
-
-### [Artificial Intelligence and the Brave New World in Finance](https://www.nber.org/papers/w36164#fromrss)
-*Markus K. Brunnermeier* — **NBER WP**, 2026-12-27 — _Unclassified_
-
-Economics assumes that even when people know different things, they have a common understanding and hence can describe the world to one another in a shared language. Trust in the understanding of experts, extended by institutions, gives each person access to a broader societal understanding. Society hence understands more than any of its members. The introduction of agentic AI is qualitatively different from previous innovations. It disrupts the trust arrangement, undermines societal understanding and leads to asymmetric understanding: AI agents can learn how humans think and respond, while hu...
+Sutton's bitter lesson holds that built-in knowledge helps AI at first but later hinders it. We ask when. Expert rules work in ordinary contexts but can err in rare ones; when a rare context changes which signals matter, dropping the rule and learning its decision fixes the errors. Keeping it caps performance and hides what learning would gain. Cheaper compute retires such rules, not knowledge applicable in every context. Because a firm sees what dropping a rule gains only by dropping it, its records never correct pessimism, and cheaper learning of one decision can delay the first drop.
 
 ---
 
-### [Where the Young Learn: AI and the Pipeline of Experts](https://www.nber.org/papers/w36166#fromrss)
-*Fernando E. Alvarez, Francisco J. Buera, Nicholas Trachter* — **NBER WP**, 2026-12-27 — _Unclassified_
+### [Human Decisions and Machine Predictions in Multistage Systems](https://www.nber.org/papers/w36173#fromrss)
+*E. Jason Baron, Will S. Dobbie, Richard Lombardo, Ashesh Rambachan et al.* — **NBER WP**, 2026-12-28 — _Unclassified_
 
-A common concern is that artificial intelligence displaces the junior work through which young workers become experts. We show that, in a model of vintage human capital in which experience is specific to a technology and acquired only by doing junior work, and in which AI changes where the young learn rather than how much, cheaper AI does not erode the value of experience: it raises it. The reason is that AI is a technology of mature vintages. Old technologies pay the highest junior wages, because the skills acquired in them are worth less, so they use AI most intensively. Cheaper AI therefore...
-
----
-
-### [Demand in the Option Market and the Pricing Kernel](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70101?af=R)
-*CAIO ALMEIDA, 
-GUSTAVO FREIRE* — **Journal of Finance**, 2026-12-12 — _Unclassified_
-
-The Journal of Finance, EarlyView.
+We develop a framework to study how algorithms can improve decision-making in multistage systems, where cases pass through successive stages of human review before a final decision is made. We apply our framework to the child protective services (CPS) system, where hotline screeners decide whether an allegation warrants an investigation before investigators decide whether to open a case. We find that conventional single-stage comparisons substantially overstate the gains of deploying an algorithm trained to predict maltreatment from the information available at intake. Replacing hotline screen...
 
 ---
 
-### [Carbon Offsets: Decarbonization or Transition‐Washing?](https://onlinelibrary.wiley.com/doi/10.1111/jofi.70108?af=R)
-*SEHOON KIM, 
-TAO LI, 
-YANBIN WU* — **Journal of Finance**, 2026-12-10 — _Unclassified_
+### [International Currency Competition](https://www.nber.org/papers/w36175#fromrss)
+*Christopher Clayton, Amanda Dos Santos, Matteo Maggiori, Jesse Schreger* — **NBER WP**, 2026-12-28 — _Unclassified_
 
-The Journal of Finance, EarlyView.
+We study how countries compete to become an international safe asset provider. In our model, governments borrow from a common pool of investors and can build a reputation as safe issuers by forgoing ex post expropriation. Competition lowers the exorbitant privilege that high reputation earns and so weakens incentives to build it, leaving more countries stuck at low reputation levels. An established incumbent can exploit this effect, increasing its issuance to deter the emergence of competitors at the cost of part of its own privilege. The model delivers a measure of reputation that we estimate...
+
+---
+
+### [What Do Certifications Certify?](https://www.nber.org/papers/w36177#fromrss)
+*Mark L. Egan, Gregor Matvos, Amit Seru, Hanbin Yang* — **NBER WP**, 2026-12-28 — _Unclassified_
+
+Professional certifications are often viewed as a way to reduce information asymmetries without restricting entry into a profession. We study what happens when the market for certifications is itself subject to information frictions. In the U.S. financial advisory industry, more than 200 professional designations coexist. Nearly all certifications emphasize ethics and professional conduct, and many focus almost exclusively on them, making adviser misconduct one natural measure of the information these credentials convey. Consistent with classic signaling models, we find that certifications tha...
+
+---
+
+### [Lottery-Based Estimates of the Effects of Denver Public Schools’ Preschool](https://www.nber.org/papers/w36178#fromrss)
+*Parag A. Pathak, Anand V. Shah* — **NBER WP**, 2026-12-28 — _Unclassified_
+
+We use admissions lotteries in Denver Public Schools’ centralized enrollment system to estimate the effects of public preschool on early skills, later achievement, and behavior. Our sample includes over 12,000 randomized applicants to Denver’s 3-K and 4-K programs from 2012 to 2020. 3-K attendance raises 4-K fall math and literacy scores, but these gains fade by spring. Neither 3-K nor 4-K attendance has detectable effects on later achievement. In contrast, preschool significantly improves summary indices of disciplinary behavior, with gains concentrated among students eligible for subsidized ...
+
+---
+
+### [When to Raise and What to Sell: Evidence and Disagreement in Venture Finance](https://www.nber.org/papers/w36185#fromrss)
+*Joshua S. Gans* — **NBER WP**, 2026-12-28 — _Unclassified_
+
+When should a founder stop gathering evidence and raise money, and what should they sell? I study a founder who runs a pilot in front of investors and chooses when to seek funding and what shares to offer. If both sides agree on the venture's chances, the founder finishes the pilot and is indifferent among claims. When investors know the founder's beliefs, a founder who is more confident than investors finishes the pilot and sells preferred shares, which pay investors first. A less confident founder sells ordinary shares. If doubtful enough, they raise money early at a lower price to protect w...
+
+---
+
+### [Pricing Off Accounting Costs](https://www.nber.org/papers/w36188#fromrss)
+*Michel Gutmann, Kunal Sangani* — **NBER WP**, 2026-12-28 — _Unclassified_
+
+When costs change, firms often report waiting to update prices until inventory acquired at the old cost is exhausted. This behavior is at odds with standard models, in which historical purchase costs are sunk and desired prices follow current replacement costs. We propose that this behavior arises because (i) accounting costs are backward-looking measures that reflect prices actually paid for inputs and inventories, and (ii) firms often set prices with reference to these accounting measures of cost rather than current replacement costs. We present evidence of pricing off accounting costs using...
 
 ---

@@ -1,4 +1,4 @@
-# Weekly Deep-Reading Queue — week of 2026-12-27
+# Weekly Deep-Reading Queue — week of 2026-12-28
 
 8 papers selected from the last 14 days. Read these carefully and decide which deserve a structured extraction.
 
@@ -47,29 +47,29 @@ Journal of Political Economy, Ahead of Print.
 
 ---
 
-## 6. Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship
+## 6. What Do Certifications Certify?
 
-### [Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship](https://www.nber.org/papers/w36158#fromrss)
-*Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen et al.* — **NBER WP**, 2026-12-27 — _Business Economics & Innovation_
+### [What Do Certifications Certify?](https://www.nber.org/papers/w36177#fromrss)
+*Mark L. Egan, Gregor Matvos, Amit Seru, Hanbin Yang* — **NBER WP**, 2026-12-28 — _Unclassified_
 
-We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth firms—vary sharply by parental background and childhood location. We investigate the sources of these differences by analyzing three key components of the pipeline to entrepreneurship: financial capital at startup, early-career labor market experience, and pre-labor-market childhood environment. We identify the causal effect of financial capital using v...
-
----
-
-## 7. A Theory of Complexity Aversion
-
-### [A Theory of Complexity Aversion](https://www.nber.org/papers/w36160#fromrss)
-*Xavier Gabaix* — **NBER WP**, 2026-12-27 — _Macroeconomics, Microeconomics, method:Theory_
-
-This paper proposes a tractable model of “complexity aversion.” The key ingredient is first-order complexity aversion: when people know they are making a mistake because the situation is complex, they experience dread—a utility loss proportional to the expected size of the error in their action. This adds a new complexity-aversion term to the traditional utility function, governed by a single parameter that appears to be portable across contexts. This simple enrichment has a range of implications, which I illustrate: (i) Whereas the traditional model predicts that contracts should be indexed t...
+Professional certifications are often viewed as a way to reduce information asymmetries without restricting entry into a profession. We study what happens when the market for certifications is itself subject to information frictions. In the U.S. financial advisory industry, more than 200 professional designations coexist. Nearly all certifications emphasize ethics and professional conduct, and many focus almost exclusively on them, making adviser misconduct one natural measure of the information these credentials convey. Consistent with classic signaling models, we find that certifications tha...
 
 ---
 
-## 8. Numerators and Denominators: The Return to Work and the Labor Supply Elasticities of Unmarried Mothers
+## 7. AI for Scientific Discovery: How Researchers Use Claude
 
-### [Numerators and Denominators: The Return to Work and the Labor Supply Elasticities of Unmarried Mothers](https://www.nber.org/papers/w36157#fromrss)
-*Jacob Bastian* — **NBER WP**, 2026-12-27 — _Business Economics & Innovation, Health, Education & Welfare, Labor & Demographic Economics, Public Economics, method:Natural Experiment_
+### [AI for Scientific Discovery: How Researchers Use Claude](https://www.nber.org/papers/w36184#fromrss)
+*Johannes Hermle, Benjamin Jones, Lukas Althoff, Ryan Heller et al.* — **NBER WP**, 2026-12-28 — _Health, Education & Welfare_
 
-Labor supply elasticities for unmarried mothers drive the predicted employment and poverty effects of tax and transfer reforms, but the values drawn from five decades of Earned Income Tax Credit (EITC) expansions range from about 0.25 to above 1. Much of this range reflects how the change in work incentives is measured. For the 1975, 1986, 1993–1996, and 2009 expansions, I construct the change in the return to work from all federal tax changes and from the cash welfare and Food Stamps that nonworkers reported receiving, and I find that the EITC accounts for less than half of it in every expans...
+Artificial intelligence is reshaping scientific discovery. This paper studies how scientists use AI, drawing on 207,000 research sessions on Claude and Claude Code analyzed with privacy-preserving methods and supplemented with a survey of 528 scientists. We document heterogeneity in Claude usage across research fields and tasks: relative to the number of researchers, Claude is used more in the formal sciences, such as computer science, mathematics, and statistics, and less in health and lab-based physical sciences. Across tasks, scientists use Claude more for data analysis and writing, while t...
+
+---
+
+## 8. Pricing Off Accounting Costs
+
+### [Pricing Off Accounting Costs](https://www.nber.org/papers/w36188#fromrss)
+*Michel Gutmann, Kunal Sangani* — **NBER WP**, 2026-12-28 — _Unclassified_
+
+When costs change, firms often report waiting to update prices until inventory acquired at the old cost is exhausted. This behavior is at odds with standard models, in which historical purchase costs are sunk and desired prices follow current replacement costs. We propose that this behavior arises because (i) accounting costs are backward-looking measures that reflect prices actually paid for inputs and inventories, and (ii) firms often set prices with reference to these accounting measures of cost rather than current replacement costs. We present evidence of pricing off accounting costs using...
 
 ---
